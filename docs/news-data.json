@@ -1,27 +1,74 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-11-28T10:57:13.834880+00:00",
+  "fetched_at": "2026-11-28T18:45:29.321161+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-11-28T10:57:13.834880+00:00",
-      "recent_count": 7
+      "checked_at": "2026-11-28T18:45:29.321161+00:00",
+      "recent_count": 4
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-11-28T10:57:13.834880+00:00",
-      "recent_count": 12
+      "checked_at": "2026-11-28T18:45:29.321161+00:00",
+      "recent_count": 6
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-11-28T10:57:13.834880+00:00",
+      "checked_at": "2026-11-28T18:45:29.321161+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "8cc13e4cc8a357ba",
+      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+      "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+      "source": "CoinDesk",
+      "published_at": "2026-11-28T16:01:54+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "b784da6bd4bfbf6b",
+      "title": "Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it.",
+      "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+      "source": "CoinDesk",
+      "published_at": "2026-11-28T14:00:00+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-11-28T13:55:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "700a6622481c4621",
+      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+      "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-11-28T13:28:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "427877d06a8f525e",
+      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+      "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+      "source": "CoinDesk",
+      "published_at": "2026-11-28T13:02:18+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "ded59b713f26b995",
       "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
@@ -50,15 +97,6 @@
       "topic": "Market context"
     },
     {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-27T22:12:51+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
       "id": "f05f916727ad8735",
       "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
       "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -77,135 +115,6 @@
         "BTC"
       ],
       "topic": "Market context"
-    },
-    {
-      "id": "f254dae2f02c25e5",
-      "title": "China sets March 2027 rollout for blockchain identity regulations",
-      "url": "https://cointelegraph.com/news/china-march-2027-rollout-blockchain-identity-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-27T17:37:23+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "1a7c4d701c8dccd6",
-      "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-27T16:48:51+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "901f88314b667376",
-      "title": "What was Coinbase worth while Nasdaq was closed?",
-      "url": "https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-27T14:40:54+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "0524f6ac354f3ff0",
-      "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
-      "url": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-27T13:44:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "7fe7caea7d6d152d",
-      "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
-      "url": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports",
-      "source": "CoinDesk",
-      "published_at": "2026-11-27T13:19:10+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "13d87dc4caf93b50",
-      "title": "Brazil\u2019s stock exchange pushes stablecoin launch back to 2027",
-      "url": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-27T12:39:54+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "7d02ae52d59abc77",
-      "title": "Austria-supervised crypto firms report 20.4B euros in H1 trading volume",
-      "url": "https://cointelegraph.com/news/austria-supervised-crypto-firms-report-204b-h1-volume?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-27T12:20:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "426f476fb2a6ade8",
-      "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-      "url": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
-      "source": "CoinDesk",
-      "published_at": "2026-11-27T12:16:07+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "248fa209d66bd4bd",
-      "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
-      "url": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
-      "source": "CoinDesk",
-      "published_at": "2026-11-27T11:45:47+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "a6c03e9c645ccb9f",
-      "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-      "url": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-      "source": "CoinDesk",
-      "published_at": "2026-11-27T11:34:37+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "feb7013d6deaeac7",
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-      "source": "CoinDesk",
-      "published_at": "2026-11-27T11:22:42+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "83418ac1dfd84d84",
-      "title": "Bitcoin supply metric hits 11-year low as new \u2018capitulation\u2019 signal arrives",
-      "url": "https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-27T11:14:28+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "19fbb7ef7acb30a3",
-      "title": "Injective asks SEC to allow order books for tokenized stock trading",
-      "url": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-      "source": "CoinDesk",
-      "published_at": "2026-11-27T11:07:17+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
     }
   ],
   "events": [
