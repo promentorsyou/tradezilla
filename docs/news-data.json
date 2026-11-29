@@ -1,27 +1,54 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-11-29T16:22:25.557830+00:00",
+  "fetched_at": "2026-11-29T22:47:04.174088+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-11-29T16:22:25.557830+00:00",
-      "recent_count": 2
+      "checked_at": "2026-11-29T22:47:04.174088+00:00",
+      "recent_count": 4
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-11-29T16:22:25.557830+00:00",
+      "checked_at": "2026-11-29T22:47:04.174088+00:00",
       "recent_count": 5
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-11-29T16:22:25.557830+00:00",
+      "checked_at": "2026-11-29T22:47:04.174088+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "2d803882d705f8fd",
+      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+      "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+      "source": "CoinDesk",
+      "published_at": "2026-11-29T22:37:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "42e79f6fdd9e47b4",
+      "title": "Prediction market court moves will take some time: State of Crypto",
+      "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+      "source": "CoinDesk",
+      "published_at": "2026-11-29T22:22:44+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "4c3d6825ccf76aa4",
+      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "source": "CoinDesk",
+      "published_at": "2026-11-29T18:27:05+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "552e43ae5e35357a",
       "title": "Here\u2019s what happened in crypto today",
@@ -74,17 +101,6 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-29T07:55:00+00:00",
       "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "852dce40f0757d74",
-      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-      "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-      "source": "CoinDesk",
-      "published_at": "2026-11-28T19:06:11+00:00",
-      "symbols": [
-        "BTC"
-      ],
       "topic": "Market context"
     }
   ],
