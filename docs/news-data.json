@@ -1,27 +1,38 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-11-28T18:45:29.321161+00:00",
+  "fetched_at": "2026-11-29T00:05:34.364734+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-11-28T18:45:29.321161+00:00",
-      "recent_count": 4
+      "checked_at": "2026-11-29T00:05:34.364734+00:00",
+      "recent_count": 5
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-11-28T18:45:29.321161+00:00",
-      "recent_count": 6
+      "checked_at": "2026-11-29T00:05:34.364734+00:00",
+      "recent_count": 4
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-11-28T18:45:29.321161+00:00",
+      "checked_at": "2026-11-29T00:05:34.364734+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "852dce40f0757d74",
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "source": "CoinDesk",
+      "published_at": "2026-11-28T19:06:11+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "8cc13e4cc8a357ba",
       "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
@@ -94,26 +105,6 @@
       "source": "Cointelegraph",
       "published_at": "2026-11-28T07:43:00+00:00",
       "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "f05f916727ad8735",
-      "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-      "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-27T21:15:29+00:00",
-      "symbols": [],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "68d5fa25637e2b44",
-      "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
-      "url": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-27T19:23:00+00:00",
-      "symbols": [
-        "BTC"
-      ],
       "topic": "Market context"
     }
   ],
