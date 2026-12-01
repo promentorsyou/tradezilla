@@ -1,27 +1,224 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-11-30T14:37:21.256095+00:00",
+  "fetched_at": "2026-12-01T05:04:57.867098+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-11-30T14:37:21.256095+00:00",
-      "recent_count": 10
+      "checked_at": "2026-12-01T05:04:57.867098+00:00",
+      "recent_count": 17
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-11-30T14:37:21.256095+00:00",
-      "recent_count": 12
+      "checked_at": "2026-12-01T05:04:57.867098+00:00",
+      "recent_count": 17
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-11-30T14:37:21.256095+00:00",
+      "checked_at": "2026-12-01T05:04:57.867098+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "5d72ed6c044f9e38",
+      "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+      "url": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-01T04:30:35+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "fc40df6af7cbcbcc",
+      "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+      "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
+      "source": "CoinDesk",
+      "published_at": "2026-12-01T04:24:06+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "35ce08424339972e",
+      "title": "Anthropic tests 14-day \u2018speed limit\u2019 on AI models building successors",
+      "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-01T00:37:27+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "897a6ca837ac1eef",
+      "title": "Cosmos Hub to restart after pausing 12 hours to patch vulnerability",
+      "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-11-30T23:54:05+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "65357075d39734df",
+      "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+      "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+      "source": "CoinDesk",
+      "published_at": "2026-11-30T23:29:27+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "8d4e8dd2ac6fb4a8",
+      "title": "U.S. Senate committee advances CFTC nominees to final vote",
+      "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+      "source": "CoinDesk",
+      "published_at": "2026-11-30T23:14:31+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "06a5fdcef8038d8e",
+      "title": "USD1 recovered its peg, but can Gate\u2019s customers get their tokens back on time?",
+      "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-11-30T22:42:35+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "63e7639910b2f76f",
+      "title": "Mercado Bitcoin restores more trading services after $49M hack",
+      "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-11-30T22:37:43+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "315dcb280d526514",
+      "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+      "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-11-30T22:16:24+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "0501aa7385cda859",
+      "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+      "url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-11-30T21:08:37+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "41d7aa55c3d5eb05",
+      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+      "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+      "source": "CoinDesk",
+      "published_at": "2026-11-30T20:38:01+00:00",
+      "symbols": [
+        "BTC",
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "cd77801603c673be",
+      "title": "XRP Ledger\u2019s tokenized fund market posts 10x annual growth, led by credit funds",
+      "url": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-11-30T19:26:45+00:00",
+      "symbols": [
+        "XRP"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "dc436c87f6a9680c",
+      "title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
+      "url": "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
+      "source": "CoinDesk",
+      "published_at": "2026-11-30T19:09:31+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "c2529596d9a0d6ad",
+      "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+      "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-11-30T17:12:32+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "689223c7c25b57a3",
+      "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+      "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
+      "source": "CoinDesk",
+      "published_at": "2026-11-30T17:02:15+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "56b17fa2b221104e",
+      "title": "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash",
+      "url": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits",
+      "source": "CoinDesk",
+      "published_at": "2026-11-30T16:50:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "a4702d4943cdbdcf",
+      "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+      "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
+      "source": "CoinDesk",
+      "published_at": "2026-11-30T16:47:12+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "656dd635b52cf37b",
+      "title": "DATs are attracting activist investors. Here\u2019s what shareholders can expect",
+      "url": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
+      "source": "CoinDesk",
+      "published_at": "2026-11-30T15:53:47+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "6adb1e2093f85e0f",
+      "title": "Malaysia\u2019s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+      "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+      "source": "CoinDesk",
+      "published_at": "2026-11-30T15:25:16+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Flows / liquidity"
+    },
+    {
+      "id": "a1fe19f317038838",
+      "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
+      "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
+      "source": "CoinDesk",
+      "published_at": "2026-11-30T15:08:11+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "1ed8e5d38900477e",
       "title": "Core Scientific secures $1.125B loan for AI data center expansion",
@@ -75,7 +272,7 @@
     },
     {
       "id": "fae38fc29a9c1c1f",
-      "title": "Live updates: Bitcoin holding near $59,000, eyeing almost a 25% loss for November",
+      "title": "Live updates: Bitcoin closes out November near the lows, losing nearly 25%",
       "url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
       "source": "CoinDesk",
       "published_at": "2026-11-30T12:10:44+00:00",
@@ -154,88 +351,14 @@
       "topic": "Flows / liquidity"
     },
     {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-30T06:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
       "id": "aac924ae3ddc84d8",
-      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "title": "Ripple's lending proposal wins enough votes to bring interest payments to XRP Ledger",
       "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
       "source": "CoinDesk",
       "published_at": "2026-11-30T05:13:26+00:00",
       "symbols": [
         "XRP"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "e56f50c39bdc9bea",
-      "title": "Buda says hacker accessed 190K customers\u2019 data by guessing a password",
-      "url": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-30T04:44:54+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "9eea46efa90449f6",
-      "title": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
-      "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
-      "source": "CoinDesk",
-      "published_at": "2026-11-30T04:15:23+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "c3ad377ef7e04232",
-      "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
-      "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-30T03:00:46+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "0e898d1d423a37fd",
-      "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler\u2019s Digest",
-      "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-29T23:10:47+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "2d803882d705f8fd",
-      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-      "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
-      "source": "CoinDesk",
-      "published_at": "2026-11-29T22:37:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "42e79f6fdd9e47b4",
-      "title": "Prediction market court moves will take some time: State of Crypto",
-      "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
-      "source": "CoinDesk",
-      "published_at": "2026-11-29T22:22:44+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "4c3d6825ccf76aa4",
-      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-      "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
-      "source": "CoinDesk",
-      "published_at": "2026-11-29T18:27:05+00:00",
-      "symbols": [],
       "topic": "Market context"
     }
   ],
