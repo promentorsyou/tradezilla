@@ -1,33 +1,109 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-01T23:44:40.789726+00:00",
+  "fetched_at": "2026-12-02T18:35:25.203029+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-01T23:44:40.789726+00:00",
-      "recent_count": 18
+      "checked_at": "2026-12-02T18:35:25.203029+00:00",
+      "recent_count": 19
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-01T23:44:40.789726+00:00",
-      "recent_count": 20
+      "checked_at": "2026-12-02T18:35:25.203029+00:00",
+      "recent_count": 18
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-01T23:44:40.789726+00:00",
+      "checked_at": "2026-12-02T18:35:25.203029+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
     {
-      "id": "aa6271877de23a7e",
-      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
-      "url": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "id": "e733286d735c3ab5",
+      "title": "Frozen USD1 from Binance hack returned to exchange",
+      "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published_at": "2026-12-01T23:23:33+00:00",
+      "published_at": "2026-12-02T17:41:57+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "b6c6c7bf90ce8888",
+      "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+      "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-02T17:10:07+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "dc943e6b3a7499f3",
+      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+      "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T16:54:36+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "a0bc7162185da15f",
+      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T16:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "c32c3eb326574233",
+      "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+      "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T15:52:58+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "8baa69b6c78b34b4",
+      "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
+      "url": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T15:36:49+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "5383d86b9a97695c",
+      "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+      "url": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "feae7dc4eec83bca",
+      "title": "Why crypto companies are rushing to get national bank status",
+      "url": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T14:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "1815368c7068707a",
+      "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
+      "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T14:00:00+00:00",
       "symbols": [],
       "topic": "Market context"
     },
@@ -36,7 +112,227 @@
       "title": "Here\u2019s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published_at": "2026-12-01T22:48:37+00:00",
+      "published_at": "2026-12-02T13:50:25+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "cb113d7de3c31a55",
+      "title": "Trump-linked USD1\u2019s administrator moves $28 million out of Binance hacker\u2019s wallet",
+      "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T13:45:23+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "38abb64968b4bf28",
+      "title": "Bitcoin just touched the price level to go long again: Kaizen\u2019s Brian Jung",
+      "url": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-02T13:30:00+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "4780f154339135ac",
+      "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
+      "url": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T13:09:40+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "034942718393ce14",
+      "title": "At least a fifth of French adults have dabbled in crypto assets, AMF finds",
+      "url": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-02T12:38:26+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "9e4cbbcc878cfc62",
+      "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T12:33:53+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "85bd12a894e25e73",
+      "title": "Dutch cop jailed for stealing crypto using police records",
+      "url": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-02T12:13:07+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "2cfccad2811851ec",
+      "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
+      "url": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T12:09:21+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "dc7c975571463db2",
+      "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+      "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T11:45:51+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Flows / liquidity"
+    },
+    {
+      "id": "04ee9406e646b305",
+      "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
+      "url": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T11:22:38+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "29abcaa067145e8c",
+      "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+      "url": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-02T11:05:55+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "480a7b61cf940eb2",
+      "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+      "url": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-02T10:32:23+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "e8a1006bd5c69f50",
+      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+      "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-02T09:51:47+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "6e864c2eaeef5012",
+      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+      "url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-02T08:32:09+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Flows / liquidity"
+    },
+    {
+      "id": "7e37b5fea88f089a",
+      "title": "World\u2019s second-largest Perp DEX opens registrations for its VAR token airdrop",
+      "url": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T08:14:35+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "240b6859b4d5268a",
+      "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
+      "url": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T07:13:47+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "26e819c82d43e2a2",
+      "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+      "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T07:03:17+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "3fde749f6f3d9dee",
+      "title": "Hedge funds have dumped their bitcoin shorts and it's not necessarily bullish",
+      "url": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T05:16:57+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "c083f1e2784dbf28",
+      "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
+      "url": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-02T04:57:34+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "5d9d2ea9a06471b1",
+      "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+      "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T04:49:30+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "ce63d61b5d7b9c98",
+      "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
+      "url": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
+      "source": "CoinDesk",
+      "published_at": "2026-12-02T04:39:13+00:00",
+      "symbols": [
+        "XRP"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "93fb0439095e948d",
+      "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
+      "url": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-02T01:42:59+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "aa6271877de23a7e",
+      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+      "url": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-01T23:23:33+00:00",
       "symbols": [],
       "topic": "Market context"
     },
@@ -85,322 +381,6 @@
       "symbols": [
         "ZEC"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "8a649508aab42970",
-      "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-      "url": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T17:19:37+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "bc66e5a512fc1e6a",
-      "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-      "url": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T17:09:16+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "65c7b09b4b13fd69",
-      "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-      "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T16:50:53+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "3a35f3b20888a6d4",
-      "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-      "url": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T16:17:59+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "b0f7bc5283dc732f",
-      "title": "Nvidia\u2019s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-      "url": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T15:38:03+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "5703481fd0879311",
-      "title": "Ripple\u2019s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-      "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T15:06:18+00:00",
-      "symbols": [
-        "XRP"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "da016ab0103b9d35",
-      "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-      "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T14:05:47+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "a8c19e5576700608",
-      "title": "ECB digital euro initiative draws interest from 130 institutions",
-      "url": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T13:53:35+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "e2d2ac25f0aaac09",
-      "title": "What if AI breaks Bitcoin\u2019s SHA-256? Satoshi had a plan",
-      "url": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T13:30:00+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "a27916693ba4101e",
-      "title": "Judge backs six-week deadline to return crypto from Binance hack",
-      "url": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T13:05:43+00:00",
-      "symbols": [],
-      "topic": "Security / operations"
-    },
-    {
-      "id": "f20519c78a5bdfe2",
-      "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
-      "url": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T13:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "62a828a62145897d",
-      "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
-      "url": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T12:55:42+00:00",
-      "symbols": [
-        "BTC",
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "563f01299cf4ab60",
-      "title": "Live updates: Bitcoin rises to $60,000 in tepid bounce after November tumble",
-      "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T12:51:11+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "f8348f43464f6060",
-      "title": "Russia\u2019s biggest bank rolls out wallets with BTC, ETH and USDT support",
-      "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T12:47:02+00:00",
-      "symbols": [
-        "BTC",
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "7d3884fe81754465",
-      "title": "Bitcoin investor\u2019s Caribbean enclave would allow only crypto-focused banks",
-      "url": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T12:29:12+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "2fe2774eb1a037d1",
-      "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T12:22:36+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "694b3b5eeefd4fcc",
-      "title": "OpenAI struggles to close $20 billion round after cutting valuation",
-      "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T12:11:49+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "85831a53d3549953",
-      "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
-      "url": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T11:51:15+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "f45efa3dd3aeba1d",
-      "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
-      "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T11:43:15+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "9ad7e7b1228020e2",
-      "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
-      "url": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T10:46:47+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "379993a0b227b8ec",
-      "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T10:40:06+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "aa42280b0874ec73",
-      "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
-      "url": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T09:56:03+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "e9a27efb9206b466",
-      "title": "French bank\u2019s $133M hack tops November crypto-linked thefts: PeckShield",
-      "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T09:49:59+00:00",
-      "symbols": [],
-      "topic": "Security / operations"
-    },
-    {
-      "id": "4848bcb86425cd92",
-      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-      "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T08:49:40+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "135863e610bad0d5",
-      "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
-      "url": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T08:25:07+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "37ebeca496ccb95c",
-      "title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-      "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T06:35:42+00:00",
-      "symbols": [
-        "BTC",
-        "ZEC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "ee00f3f9d7f32ca8",
-      "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
-      "url": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T05:41:39+00:00",
-      "symbols": [
-        "ZEC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "5d72ed6c044f9e38",
-      "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-      "url": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T04:30:35+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "fc40df6af7cbcbcc",
-      "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-      "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
-      "source": "CoinDesk",
-      "published_at": "2026-12-01T04:24:06+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "35ce08424339972e",
-      "title": "Anthropic tests 14-day \u2018speed limit\u2019 on AI models building successors",
-      "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-01T00:37:27+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "897a6ca837ac1eef",
-      "title": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
-      "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-11-30T23:54:05+00:00",
-      "symbols": [],
       "topic": "Market context"
     }
   ],
