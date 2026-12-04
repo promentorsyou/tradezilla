@@ -1,27 +1,225 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-04T10:12:07.378792+00:00",
+  "fetched_at": "2026-12-04T19:09:55.057951+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-04T10:12:07.378792+00:00",
-      "recent_count": 18
+      "checked_at": "2026-12-04T19:09:55.057951+00:00",
+      "recent_count": 17
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-04T10:12:07.378792+00:00",
+      "checked_at": "2026-12-04T19:09:55.057951+00:00",
       "recent_count": 19
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-04T10:12:07.378792+00:00",
+      "checked_at": "2026-12-04T19:09:55.057951+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "b0bbbc901c0bd20e",
+      "title": "CFTC sets out public-interest test for prediction markets",
+      "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T17:48:49+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "03b2e2dae01d5867",
+      "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+      "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T17:18:57+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "df75121d09c4d759",
+      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+      "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T17:11:04+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "f2955ba6bc284bdf",
+      "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+      "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T17:02:57+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "607cd4d0986f1d2d",
+      "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T16:40:07+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "b20bcb4c8f072e21",
+      "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+      "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "eda0c9c2474d9343",
+      "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+      "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T15:10:31+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "5257df6b419b9429",
+      "title": "Hyperliquid\u2019s post-quantum technical proposal expected in Q1 2027",
+      "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T13:49:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "8d2a9b7f702da06b",
+      "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+      "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T13:32:32+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T13:27:41+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "5055a7f364735496",
+      "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+      "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T13:01:00+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "ff416b5ce2bd07b5",
+      "title": "Gemini eyes switch to Amazon after Cloudflare CEO\u2019s crypto warning",
+      "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T12:38:40+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "6a9e73d56f4d5156",
+      "title": "Quantum security scare aside, don\u2019t forget the dollar and U.S. payrolls data",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T12:17:26+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "5f7b9bea48f4340a",
+      "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T11:55:07+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "5f091d70a7701307",
+      "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+      "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T11:20:46+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "efc82d4f20bee2f5",
+      "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
+      "url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T11:01:10+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "03b6c70313333427",
+      "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
+      "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T11:00:12+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "620e529d33b07059",
+      "title": "Bitcoin price tags $50K as developers pledge January quantum \u2018proposals\u2019",
+      "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T10:54:21+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "012d4479e8f6ac3d",
+      "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
+      "url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T10:45:01+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "b4aa77beaf4111c6",
+      "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
+      "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T10:27:10+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "da126ef894632677",
       "title": "Hyperliquid says its main blockchain is \u2018well-positioned to move to post-quantum\u2019",
@@ -82,15 +280,6 @@
       "symbols": [
         "BTC"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T06:00:00+00:00",
-      "symbols": [],
       "topic": "Market context"
     },
     {
@@ -189,208 +378,6 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-03T20:19:09+00:00",
       "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "18e7c390caf74079",
-      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-      "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T18:49:01+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "6fd55a9a53c8f6f6",
-      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
-      "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T18:27:37+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "2a94130f9eeba99e",
-      "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-      "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T18:06:57+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "c2c58a045f31407b",
-      "title": "Who gets paid when stablecoins reach Jamaica?",
-      "url": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T17:21:49+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "1571bb612bd0a660",
-      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-      "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T17:03:38+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "24fa69e354d526bb",
-      "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
-      "url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T16:54:43+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "80cdfdf1f6f9ba9f",
-      "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T16:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "d8dd7fdade731e41",
-      "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
-      "url": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T15:26:36+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "35148b2448eaac02",
-      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-      "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T14:32:11+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "8ef8cb4ab848c498",
-      "title": "Sky co-founder resigns as foundation director after liquidity crunch",
-      "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T14:19:39+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "d226f61665ec77c3",
-      "title": "Sequoia backs new crypto trading tech platform Twilight",
-      "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T14:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "777d195427468bb5",
-      "title": "Crypto teams set timelines for quantum defenses after NSA warning",
-      "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T13:46:01+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "53bb0309cbedea76",
-      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
-      "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T13:45:02+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "74bdc0d742b5898e",
-      "title": "As bitcoin wilts, there\u2019s one crypto-market sector that\u2019s forging ahead",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T12:38:49+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "57fc8fe304f9bfb4",
-      "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
-      "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T12:10:56+00:00",
-      "symbols": [
-        "ZEC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "66bd15ec93ac1252",
-      "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
-      "url": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T12:02:13+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "15a5d7be39eb6ce1",
-      "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T11:48:26+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "3c21215a083132cf",
-      "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
-      "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T11:23:21+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "27f77c6042e0b3ac",
-      "title": "South Korea delays crypto income tax for fourth time",
-      "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T11:18:48+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "aaf32088fba630ad",
-      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-      "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T10:27:34+00:00",
-      "symbols": [
-        "BTC"
-      ],
       "topic": "Market context"
     }
   ],
