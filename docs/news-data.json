@@ -1,27 +1,196 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-03T19:58:36.304109+00:00",
+  "fetched_at": "2026-12-04T10:12:07.378792+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-03T19:58:36.304109+00:00",
-      "recent_count": 20
+      "checked_at": "2026-12-04T10:12:07.378792+00:00",
+      "recent_count": 18
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-03T19:58:36.304109+00:00",
-      "recent_count": 18
+      "checked_at": "2026-12-04T10:12:07.378792+00:00",
+      "recent_count": 19
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-03T19:58:36.304109+00:00",
+      "checked_at": "2026-12-04T10:12:07.378792+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "da126ef894632677",
+      "title": "Hyperliquid says its main blockchain is \u2018well-positioned to move to post-quantum\u2019",
+      "url": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T09:41:21+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "8c985ef63f812ce4",
+      "title": "Hardware wallet implants may share a source, Mark Karpel\u00e8s says",
+      "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T09:40:24+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "da2314aaae5d5f43",
+      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+      "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T07:52:32+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "8a883a5e5b96ec2f",
+      "title": "Ethereum\u2019s next post-quantum test puts 65,536 validators on the clock",
+      "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T07:17:55+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "506efc3b866c601d",
+      "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+      "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T06:48:07+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "df759dbbe443a45d",
+      "title": "Nearly 7 million bitcoin face a quantum threat. Here\u2019s what a cryptography break could mean",
+      "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T06:05:43+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T06:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "c82b0f7ea95bd591",
+      "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+      "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T04:53:55+00:00",
+      "symbols": [
+        "XRP"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "a770edfe1a2ebe76",
+      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019",
+      "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T04:52:59+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "2164b32d256917c9",
+      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+      "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T04:16:22+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "bb5fa7c8d9484b0a",
+      "title": "Trump signs law making data centers pay their own grid costs",
+      "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T00:37:19+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "d908902424d7da95",
+      "title": "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express",
+      "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-03T22:27:13+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "0d105bba6c695f8f",
+      "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
+      "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-03T22:10:02+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "1add8b256e753e7e",
+      "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+      "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-03T21:58:24+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "f2e36f067939c772",
+      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+      "source": "CoinDesk",
+      "published_at": "2026-12-03T21:42:27+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "e9c730ae96f7abe1",
+      "title": "Coinbase declares \u2018Code Red\u2019 as quantum fears could reshape crypto investing",
+      "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-03T21:09:19+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "f3cffb0a63ef6472",
+      "title": "Nvidia CEO tells Senate he believes company\u2019s chips are being smuggled to China",
+      "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-03T20:19:09+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "18e7c390caf74079",
       "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
@@ -150,15 +319,6 @@
       "topic": "Market context"
     },
     {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T13:15:52+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
       "id": "74bdc0d742b5898e",
       "title": "As bitcoin wilts, there\u2019s one crypto-market sector that\u2019s forging ahead",
       "url": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
@@ -232,175 +392,6 @@
         "BTC"
       ],
       "topic": "Market context"
-    },
-    {
-      "id": "a3b37a8fa10f5c1d",
-      "title": "Live updates: Bitcoin sharply lower on AI/quantum fears, as experts debate what is and what isn't fud",
-      "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T10:00:49+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "9a6b2410469fc1c8",
-      "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
-      "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T09:13:18+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "c37ba94075eb7335",
-      "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
-      "url": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T08:56:27+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "37a2d57fb1fe0cbf",
-      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T08:21:03+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "cb0cf08b67b6ae1d",
-      "title": "The U.S. just issued a quantum security warning that could put bitcoin\u2019s math to the test",
-      "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T07:28:07+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "9d86134d768bcf28",
-      "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
-      "url": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T06:46:21+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "57573ea4cdd848ec",
-      "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
-      "url": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T05:46:06+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "b0e8ca9938bcb98e",
-      "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
-      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T05:45:09+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "6c6b61815d01f9a2",
-      "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
-      "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T05:14:43+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "06479adf5c46b8a9",
-      "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
-      "url": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T04:32:15+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "9d20c4eedbe9fb61",
-      "title": "Cash is getting tight again and the Dollar Index is rallying",
-      "url": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T03:30:30+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "a93e9ac8d4538359",
-      "title": "California becomes 14th state to sue Kalshi over sports contracts",
-      "url": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T01:41:54+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "a082f5d95e49f2b7",
-      "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
-      "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-02T23:19:29+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "06754b18c9535db7",
-      "title": "Bitcoin may stay in $60K\u2013$90K range until inflation eases: CoinShares",
-      "url": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-02T22:04:48+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "41f213fee009f8d3",
-      "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
-      "url": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-02T21:46:10+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "4826edaec9f9d1ce",
-      "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
-      "url": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-02T21:33:40+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "b5140dc6c2e2adf8",
-      "title": "Why Coinbase took its stablecoin rewards case to the Fed",
-      "url": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-02T20:18:37+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
     }
   ],
   "events": [
