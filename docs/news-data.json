@@ -1,27 +1,92 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-05T09:52:28.629444+00:00",
+  "fetched_at": "2026-12-05T18:34:04.973183+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-05T09:52:28.629444+00:00",
-      "recent_count": 18
+      "checked_at": "2026-12-05T18:34:04.973183+00:00",
+      "recent_count": 11
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-05T09:52:28.629444+00:00",
-      "recent_count": 16
+      "checked_at": "2026-12-05T18:34:04.973183+00:00",
+      "recent_count": 10
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-05T09:52:28.629444+00:00",
+      "checked_at": "2026-12-05T18:34:04.973183+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "712e2e2cde3d950e",
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "source": "CoinDesk",
+      "published_at": "2026-12-05T17:56:00+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "ddda99cc32901aec",
+      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+      "source": "CoinDesk",
+      "published_at": "2026-12-05T16:10:48+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-05T14:31:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "c6d133cbfcf65ce4",
+      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+      "source": "CoinDesk",
+      "published_at": "2026-12-05T14:28:51+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "bce3635f8acbde25",
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-05T14:23:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "59e47cbf5ab2eab9",
+      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+      "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+      "source": "CoinDesk",
+      "published_at": "2026-12-05T13:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "f4daeabab8b83e56",
+      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-05T10:23:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "b9b280dffacfb6e4",
       "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
@@ -107,15 +172,6 @@
       "topic": "Market context"
     },
     {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T22:28:34+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
       "id": "b4362dfebfbbb15c",
       "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
       "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -172,195 +228,6 @@
       "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-04T19:52:10+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "b0bbbc901c0bd20e",
-      "title": "CFTC sets out public-interest test for prediction markets",
-      "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T17:48:49+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "03b2e2dae01d5867",
-      "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-      "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T17:18:57+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "df75121d09c4d759",
-      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-      "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T17:11:04+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "f2955ba6bc284bdf",
-      "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-      "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T17:02:57+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "607cd4d0986f1d2d",
-      "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
-      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T16:40:07+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "b20bcb4c8f072e21",
-      "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-      "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T16:00:00+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "eda0c9c2474d9343",
-      "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-      "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T15:10:31+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "5257df6b419b9429",
-      "title": "Hyperliquid\u2019s post-quantum technical proposal expected in Q1 2027",
-      "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T13:49:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "8d2a9b7f702da06b",
-      "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
-      "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T13:32:32+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "5055a7f364735496",
-      "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-      "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T13:01:00+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "ff416b5ce2bd07b5",
-      "title": "Gemini eyes switch to Amazon after Cloudflare CEO\u2019s crypto warning",
-      "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T12:38:40+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "6a9e73d56f4d5156",
-      "title": "Quantum security scare aside, don\u2019t forget the dollar and U.S. payrolls data",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T12:17:26+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "5f7b9bea48f4340a",
-      "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T11:55:07+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "5f091d70a7701307",
-      "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-      "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T11:20:46+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "efc82d4f20bee2f5",
-      "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
-      "url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T11:01:10+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "03b6c70313333427",
-      "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
-      "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T11:00:12+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "620e529d33b07059",
-      "title": "Bitcoin price tags $50K as developers pledge January quantum \u2018proposals\u2019",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T10:54:21+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "012d4479e8f6ac3d",
-      "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
-      "url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T10:45:01+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "b4aa77beaf4111c6",
-      "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
-      "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T10:27:10+00:00",
       "symbols": [],
       "topic": "Market context"
     }
