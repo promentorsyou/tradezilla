@@ -1,27 +1,58 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-05T01:48:04.110054+00:00",
+  "fetched_at": "2026-12-05T09:52:28.629444+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-05T01:48:04.110054+00:00",
-      "recent_count": 21
+      "checked_at": "2026-12-05T09:52:28.629444+00:00",
+      "recent_count": 18
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-05T01:48:04.110054+00:00",
-      "recent_count": 19
+      "checked_at": "2026-12-05T09:52:28.629444+00:00",
+      "recent_count": 16
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-05T01:48:04.110054+00:00",
+      "checked_at": "2026-12-05T09:52:28.629444+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "b9b280dffacfb6e4",
+      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+      "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
+      "source": "CoinDesk",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "a8c192207e3a4e41",
+      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-05T07:46:00+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "47917069d28d93b3",
+      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+      "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+      "source": "CoinDesk",
+      "published_at": "2026-12-05T02:11:09+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "e3b985aae093bac5",
       "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
@@ -331,101 +362,6 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T10:27:10+00:00",
       "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "da126ef894632677",
-      "title": "Hyperliquid says its main blockchain is \u2018well-positioned to move to post-quantum\u2019",
-      "url": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T09:41:21+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "8c985ef63f812ce4",
-      "title": "Hardware wallet implants may share a source, Mark Karpel\u00e8s says",
-      "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T09:40:24+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "da2314aaae5d5f43",
-      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-      "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T07:52:32+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "8a883a5e5b96ec2f",
-      "title": "Ethereum\u2019s next post-quantum test puts 65,536 validators on the clock",
-      "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T07:17:55+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "506efc3b866c601d",
-      "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-      "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T06:48:07+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "df759dbbe443a45d",
-      "title": "Nearly 7 million bitcoin face a quantum threat. Here\u2019s what a cryptography break could mean",
-      "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T06:05:43+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "c82b0f7ea95bd591",
-      "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-      "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T04:53:55+00:00",
-      "symbols": [
-        "XRP"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "a770edfe1a2ebe76",
-      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019",
-      "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T04:52:59+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "2164b32d256917c9",
-      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-      "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T04:16:22+00:00",
-      "symbols": [
-        "BTC"
-      ],
       "topic": "Market context"
     }
   ],
