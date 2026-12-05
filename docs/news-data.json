@@ -1,27 +1,149 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-04T19:09:55.057951+00:00",
+  "fetched_at": "2026-12-05T01:48:04.110054+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-04T19:09:55.057951+00:00",
-      "recent_count": 17
+      "checked_at": "2026-12-05T01:48:04.110054+00:00",
+      "recent_count": 21
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-04T19:09:55.057951+00:00",
+      "checked_at": "2026-12-05T01:48:04.110054+00:00",
       "recent_count": 19
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-04T19:09:55.057951+00:00",
+      "checked_at": "2026-12-05T01:48:04.110054+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "e3b985aae093bac5",
+      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+      "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+      "source": "CoinDesk",
+      "published_at": "2026-12-05T01:33:03+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "20824eade5e92997",
+      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T23:59:34+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "fefc53f39ee0d501",
+      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+      "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T23:51:40+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "683641dec724a8f9",
+      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+      "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T23:08:22+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "2aa6ce6c83e57cdf",
+      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T22:46:06+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T22:28:34+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "b4362dfebfbbb15c",
+      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+      "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T21:48:33+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "03e187d6806e222c",
+      "title": "Binance warns Chrome flaw could expose Android users\u2019 saved passwords",
+      "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T21:18:52+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "9bcf8e6a5e621a85",
+      "title": "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
+      "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T20:39:45+00:00",
+      "symbols": [
+        "SOL"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "44ff25454f7fbd12",
+      "title": "Bitcoin\u2019s plunge raises liquidation risk for Trump Media\u2019s $200 million loan",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T20:22:40+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Flows / liquidity"
+    },
+    {
+      "id": "c9c32e68ad825d71",
+      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+      "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T20:15:03+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Flows / liquidity"
+    },
+    {
+      "id": "31387fb759f99707",
+      "title": "Token Terminal to acquire Artemis\u2019 crypto data business",
+      "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-04T19:52:10+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "b0bbbc901c0bd20e",
       "title": "CFTC sets out public-interest test for prediction markets",
@@ -62,7 +184,7 @@
     },
     {
       "id": "607cd4d0986f1d2d",
-      "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+      "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
       "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
       "source": "CoinDesk",
       "published_at": "2026-12-04T16:40:07+00:00",
@@ -110,15 +232,6 @@
       "published_at": "2026-12-04T13:32:32+00:00",
       "symbols": [],
       "topic": "Policy / macro"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T13:27:41+00:00",
-      "symbols": [],
-      "topic": "Market context"
     },
     {
       "id": "5055a7f364735496",
@@ -313,71 +426,6 @@
       "symbols": [
         "BTC"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "bb5fa7c8d9484b0a",
-      "title": "Trump signs law making data centers pay their own grid costs",
-      "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-04T00:37:19+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "d908902424d7da95",
-      "title": "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express",
-      "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T22:27:13+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "0d105bba6c695f8f",
-      "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
-      "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T22:10:02+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "1add8b256e753e7e",
-      "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-      "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T21:58:24+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "f2e36f067939c772",
-      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-      "source": "CoinDesk",
-      "published_at": "2026-12-03T21:42:27+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "e9c730ae96f7abe1",
-      "title": "Coinbase declares \u2018Code Red\u2019 as quantum fears could reshape crypto investing",
-      "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T21:09:19+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "f3cffb0a63ef6472",
-      "title": "Nvidia CEO tells Senate he believes company\u2019s chips are being smuggled to China",
-      "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-03T20:19:09+00:00",
-      "symbols": [],
       "topic": "Market context"
     }
   ],
