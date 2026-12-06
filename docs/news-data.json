@@ -1,27 +1,74 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-06T08:05:52.691076+00:00",
+  "fetched_at": "2026-12-06T17:03:25.869998+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-06T08:05:52.691076+00:00",
-      "recent_count": 5
+      "checked_at": "2026-12-06T17:03:25.869998+00:00",
+      "recent_count": 2
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-06T08:05:52.691076+00:00",
-      "recent_count": 4
+      "checked_at": "2026-12-06T17:03:25.869998+00:00",
+      "recent_count": 5
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-06T08:05:52.691076+00:00",
+      "checked_at": "2026-12-06T17:03:25.869998+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "af07b2adae7906c8",
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
+      "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+      "source": "CoinDesk",
+      "published_at": "2026-12-06T16:31:23+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-06T14:20:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "4fa82cd7bb2bd434",
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-06T14:08:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "99586301007ca93e",
+      "title": "France\u2019s DeFi liability proposal could leave platforms paying",
+      "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-06T14:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "7c95e02add3b06fa",
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-06T10:40:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "1589492e47aaa80c",
       "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
@@ -33,76 +80,13 @@
     },
     {
       "id": "712e2e2cde3d950e",
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
       "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
       "source": "CoinDesk",
       "published_at": "2026-12-05T17:56:00+00:00",
       "symbols": [
         "BTC"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "ddda99cc32901aec",
-      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-      "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-      "source": "CoinDesk",
-      "published_at": "2026-12-05T16:10:48+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-05T14:31:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "c6d133cbfcf65ce4",
-      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-      "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-      "source": "CoinDesk",
-      "published_at": "2026-12-05T14:28:51+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "bce3635f8acbde25",
-      "title": "Binance announces post-quantum upgrade for blockchain security",
-      "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-05T14:23:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "59e47cbf5ab2eab9",
-      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-      "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-      "source": "CoinDesk",
-      "published_at": "2026-12-05T13:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "f4daeabab8b83e56",
-      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-      "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-05T10:23:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "b9b280dffacfb6e4",
-      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
-      "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
-      "source": "CoinDesk",
-      "published_at": "2026-12-05T09:00:00+00:00",
-      "symbols": [],
       "topic": "Market context"
     }
   ],
