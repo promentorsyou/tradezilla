@@ -1,30 +1,39 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-06T17:03:25.869998+00:00",
+  "fetched_at": "2026-12-06T23:16:42.200163+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-06T17:03:25.869998+00:00",
+      "checked_at": "2026-12-06T23:16:42.200163+00:00",
       "recent_count": 2
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-06T17:03:25.869998+00:00",
+      "checked_at": "2026-12-06T23:16:42.200163+00:00",
       "recent_count": 5
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-06T17:03:25.869998+00:00",
+      "checked_at": "2026-12-06T23:16:42.200163+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
     {
+      "id": "bfe90749afd23b93",
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+      "source": "CoinDesk",
+      "published_at": "2026-12-06T19:30:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
       "id": "af07b2adae7906c8",
-      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
       "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
       "source": "CoinDesk",
       "published_at": "2026-12-06T16:31:23+00:00",
@@ -76,17 +85,6 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-06T07:40:00+00:00",
       "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "712e2e2cde3d950e",
-      "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
-      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-      "source": "CoinDesk",
-      "published_at": "2026-12-05T17:56:00+00:00",
-      "symbols": [
-        "BTC"
-      ],
       "topic": "Market context"
     }
   ],
