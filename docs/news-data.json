@@ -1,27 +1,54 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-06T23:16:42.200163+00:00",
+  "fetched_at": "2026-12-07T04:20:55.559525+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-06T23:16:42.200163+00:00",
+      "checked_at": "2026-12-07T04:20:55.559525+00:00",
       "recent_count": 2
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-06T23:16:42.200163+00:00",
-      "recent_count": 5
+      "checked_at": "2026-12-07T04:20:55.559525+00:00",
+      "recent_count": 8
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-06T23:16:42.200163+00:00",
+      "checked_at": "2026-12-07T04:20:55.559525+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "12e9af290213417a",
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-07T00:57:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "37e62c71d445c435",
+      "title": "Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says",
+      "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-06T23:49:31+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "7301da982e0469e6",
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler\u2019s Digest",
+      "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-06T23:18:18+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "bfe90749afd23b93",
       "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
