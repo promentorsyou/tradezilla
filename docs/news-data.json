@@ -1,27 +1,240 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-07T04:20:55.559525+00:00",
+  "fetched_at": "2026-12-07T15:53:47.865892+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-07T04:20:55.559525+00:00",
-      "recent_count": 2
+      "checked_at": "2026-12-07T15:53:47.865892+00:00",
+      "recent_count": 14
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-07T04:20:55.559525+00:00",
-      "recent_count": 8
+      "checked_at": "2026-12-07T15:53:47.865892+00:00",
+      "recent_count": 12
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-07T04:20:55.559525+00:00",
+      "checked_at": "2026-12-07T15:53:47.865892+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-07T14:10:09+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "d1b0c57c7fe5405d",
+      "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
+      "url": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-07T13:51:07+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "a2ec6e65c8100d48",
+      "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+      "url": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-07T13:29:45+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "ca53827d8830f4a8",
+      "title": "Bitcoin\u2019s AI security risks are harder to predict than quantum threats",
+      "url": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-07T13:08:46+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "0c1f4368bd8154da",
+      "title": "Coinbase to move European cash accounts to Luxembourg, uniting fiat and crypto arms",
+      "url": "https://www.coindesk.com/business/2026/12/07/coinbase-to-move-european-cash-accounts-to-luxembourg-uniting-fiat-and-crypto-arms",
+      "source": "CoinDesk",
+      "published_at": "2026-12-07T12:43:01+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "9e5aa1da15f307f8",
+      "title": "Bitcoin\u2019s price crash may be nearing bottom as it drops through key Fibonacci level",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/07/bitcoin-s-price-crash-may-be-nearing-bottom-as-it-drops-through-key-fibonacci-level",
+      "source": "CoinDesk",
+      "published_at": "2026-12-07T12:27:04+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "52aab71e91f474d3",
+      "title": "Tesla ends SpaceX merger talks after failing to agree on valuation; Hyperliquid TSLA perp drops 9%",
+      "url": "https://www.coindesk.com/markets/2026/12/07/tesla-ends-spacex-merger-talks-after-failing-to-agree-on-valuation-hyperliquid-tsla-perp-drops-9",
+      "source": "CoinDesk",
+      "published_at": "2026-12-07T12:00:36+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "b95102d2922a518a",
+      "title": "Live updates: Modest bounce for bitcoin as markets brace for Fed rate hike",
+      "url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+      "source": "CoinDesk",
+      "published_at": "2026-12-07T11:49:40+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "da5a7e2f8243b030",
+      "title": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
+      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+      "source": "CoinDesk",
+      "published_at": "2026-12-07T11:41:50+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "505f96f3647b9d90",
+      "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+      "url": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-07T11:38:28+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "9b8e67b6cfe96fd6",
+      "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
+      "url": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-07T10:36:57+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "8d511606875b3db9",
+      "title": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
+      "url": "https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears",
+      "source": "CoinDesk",
+      "published_at": "2026-12-07T10:09:20+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "de2a7d1451eb0394",
+      "title": "UK targets near-final tokenized securities framework by mid-2028",
+      "url": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-07T10:08:30+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "f0385497785d9320",
+      "title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
+      "url": "https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead",
+      "source": "CoinDesk",
+      "published_at": "2026-12-07T09:53:15+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "75b6493b9c55c0d1",
+      "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+      "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-07T08:40:22+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Flows / liquidity"
+    },
+    {
+      "id": "98e930aef893d53e",
+      "title": "BN254 explained: What Ethereum\u2019s warning means for crypto",
+      "url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-07T06:00:11+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "e0db1d0ec7c04d24",
+      "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
+      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
+      "source": "CoinDesk",
+      "published_at": "2026-12-07T05:27:16+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "10315c3037bd9c46",
+      "title": "U.K.'s third-largest lender, Lloyds Bank, joins the FCA\u2019s crypto asset register",
+      "url": "https://www.coindesk.com/business/2026/12/07/u-k-highstreet-lender-lloyds-bank-joins-the-fca-s-crypto-asset-register",
+      "source": "CoinDesk",
+      "published_at": "2026-12-07T05:15:43+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "74e1bf41bc70ed30",
+      "title": "XRP Ledger tests quantum-safe security without restarting its network",
+      "url": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
+      "source": "CoinDesk",
+      "published_at": "2026-12-07T05:02:08+00:00",
+      "symbols": [
+        "XRP"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "c9cf40348568e12f",
+      "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+      "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+      "source": "CoinDesk",
+      "published_at": "2026-12-07T04:54:08+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "a75db2103fa1ca4f",
+      "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
+      "url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
+      "source": "CoinDesk",
+      "published_at": "2026-12-07T04:39:32+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "12e9af290213417a",
       "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
@@ -67,51 +280,6 @@
       "symbols": [
         "BTC"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-06T14:20:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "4fa82cd7bb2bd434",
-      "title": "Payward wins conditional OCC approval for US national trust bank",
-      "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-06T14:08:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "99586301007ca93e",
-      "title": "France\u2019s DeFi liability proposal could leave platforms paying",
-      "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-06T14:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "7c95e02add3b06fa",
-      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-      "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-06T10:40:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "1589492e47aaa80c",
-      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-      "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-06T07:40:00+00:00",
-      "symbols": [],
       "topic": "Market context"
     }
   ],
