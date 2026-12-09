@@ -1,30 +1,153 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-08T16:01:47.274628+00:00",
+  "fetched_at": "2026-12-09T01:48:58.222150+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-08T16:01:47.274628+00:00",
-      "recent_count": 25
+      "checked_at": "2026-12-09T01:48:58.222150+00:00",
+      "recent_count": 22
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-08T16:01:47.274628+00:00",
-      "recent_count": 25
+      "checked_at": "2026-12-09T01:48:58.222150+00:00",
+      "recent_count": 23
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-08T16:01:47.274628+00:00",
+      "checked_at": "2026-12-09T01:48:58.222150+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
     {
+      "id": "8ce9bad9aec64b0d",
+      "title": "Anthropic restricts frontier AI models from code-breaking research",
+      "url": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-09T01:27:31+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "ddc571dab27ff861",
+      "title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
+      "url": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
+      "source": "CoinDesk",
+      "published_at": "2026-12-08T23:40:16+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "60a8f1cd57d723bc",
+      "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+      "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-08T23:35:03+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "f95960ba7f34ef7f",
+      "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
+      "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "source": "CoinDesk",
+      "published_at": "2026-12-08T22:50:56+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-08T22:34:51+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "79bd8a3f08381857",
+      "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+      "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-08T21:19:13+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "8e0c7489114c4c23",
+      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+      "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-08T19:36:24+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "a3d1fcf32930a381",
+      "title": "Crypto\u2019s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
+      "url": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027",
+      "source": "CoinDesk",
+      "published_at": "2026-12-08T18:29:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "ec71a1e6b41730a9",
+      "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+      "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-08T18:14:25+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "03fc43e301f7a2e8",
+      "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
+      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
+      "source": "CoinDesk",
+      "published_at": "2026-12-08T17:07:13+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "0c7e70d4fe3e6c11",
+      "title": "Bitcoin consolidates near $47K as traders await Fed\u2019s tone on rates",
+      "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-08T17:01:59+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "2db5ab19ba8e649a",
+      "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
+      "url": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
+      "source": "CoinDesk",
+      "published_at": "2026-12-08T16:30:22+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "de005fe53d6f18e0",
+      "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+      "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-08T16:18:59+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
       "id": "33f0fb25af37b6ff",
-      "title": "U.S. SEC proposes framework for broker-dealers handling non-security tokenized assets",
+      "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
       "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
       "source": "CoinDesk",
       "published_at": "2026-12-08T15:52:56+00:00",
@@ -81,15 +204,6 @@
       "topic": "Market context"
     },
     {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-08T14:18:07+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
       "id": "93f9e35960d43491",
       "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
       "url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
@@ -142,7 +256,7 @@
     },
     {
       "id": "ed5026b9b60d89dd",
-      "title": "Live updates: Bitcoin holding near $47,000 as quantum upgrade proposal gets debated",
+      "title": "Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break",
       "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
       "source": "CoinDesk",
       "published_at": "2026-12-08T12:44:07+00:00",
@@ -352,175 +466,6 @@
       "url": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-08T03:22:43+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "e8047861b11d7ef4",
-      "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-      "url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
-      "source": "CoinDesk",
-      "published_at": "2026-12-08T01:27:08+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "3274525db2e02755",
-      "title": "Tornado Cash bleeds $44M after Ethereum\u2019s cryptography warning",
-      "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-08T00:57:41+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "10068a305100bd00",
-      "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
-      "url": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
-      "source": "CoinDesk",
-      "published_at": "2026-12-07T23:21:40+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "e5e79e3b219fa57f",
-      "title": "Bitcoin treasury firms split on strategy amid market downturn",
-      "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-07T22:18:21+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "e7d8cb2c80bdc14f",
-      "title": "Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg",
-      "url": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-07T22:05:31+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "32de473e5d6ba23f",
-      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-      "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-07T21:21:48+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "c3902840f4b0c621",
-      "title": "Kalshi asks Supreme Court to hold off on sports betting case",
-      "url": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-07T20:21:25+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "197ece91be071f8e",
-      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-      "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-07T19:56:18+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "c92f42eae8722967",
-      "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
-      "url": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
-      "source": "CoinDesk",
-      "published_at": "2026-12-07T19:09:10+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "d0104c7371f69b4d",
-      "title": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
-      "url": "https://www.coindesk.com/business/2026/11/24/crypto-m-and-a-in-2027-will-be-a-race-for-scale-as-wall-street-joins-the-hunt",
-      "source": "CoinDesk",
-      "published_at": "2026-12-07T18:54:56+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "6b3449cb1797a1f4",
-      "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
-      "url": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-07T18:29:37+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "d90c12ab3a380428",
-      "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
-      "url": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
-      "source": "CoinDesk",
-      "published_at": "2026-12-07T18:23:11+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "e1e1024319d6a911",
-      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-      "url": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-07T17:17:35+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "0a35a59260dd071c",
-      "title": "NYSE owner ICE turns to Circle\u2019s USDC for futures collateral as Wall Street embraces longer hours",
-      "url": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours",
-      "source": "CoinDesk",
-      "published_at": "2026-12-07T17:02:30+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "ddd501688673e7dd",
-      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-      "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-07T16:52:29+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "a22e825f401867bb",
-      "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
-      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
-      "source": "CoinDesk",
-      "published_at": "2026-12-07T16:47:27+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "32568eb384c91e5d",
-      "title": "From Wall Street's trading floors to collateral: 3 tokenization trends for 2027",
-      "url": "https://www.coindesk.com/business/2026/12/07/from-wall-street-s-trading-floors-to-collateral-3-tokenization-trends-for-2027",
-      "source": "CoinDesk",
-      "published_at": "2026-12-07T16:37:24+00:00",
       "symbols": [],
       "topic": "Market context"
     }
