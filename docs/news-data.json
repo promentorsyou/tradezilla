@@ -1,30 +1,282 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-09T13:45:14.374503+00:00",
+  "fetched_at": "2026-12-10T04:41:56.156327+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-09T13:45:14.374503+00:00",
+      "checked_at": "2026-12-10T04:41:56.156327+00:00",
       "recent_count": 25
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-09T13:45:14.374503+00:00",
-      "recent_count": 20
+      "checked_at": "2026-12-10T04:41:56.156327+00:00",
+      "recent_count": 23
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-09T13:45:14.374503+00:00",
-      "recent_count": 0
+      "checked_at": "2026-12-10T04:41:56.156327+00:00",
+      "recent_count": 2
     }
   ],
   "articles": [
     {
+      "id": "09dc00d96a3f794f",
+      "title": "Hong Kong passes crypto tax break, courting funds and family offices",
+      "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-10T03:03:46+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "d13198f1d68ff0e9",
+      "title": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
+      "url": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower",
+      "source": "CoinDesk",
+      "published_at": "2026-12-10T02:23:51+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "511d4d3f5880dc99",
+      "title": "Anthropic\u2019s elliptic curve attack could cost \u2018hundreds of millions to billions\u2019",
+      "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-10T01:03:24+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "f6d4df0070f93778",
+      "title": "Some U.S. House Democrats think there\u2019s still a place for next version of Clarity Act",
+      "url": "https://www.coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act",
+      "source": "CoinDesk",
+      "published_at": "2026-12-09T23:37:07+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "af734be440acadca",
+      "title": "Broadridge pilots stock tokenization for employee shareholders",
+      "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-09T23:10:25+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-09T22:26:52+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "2392cb55470366a2",
+      "title": "Fed\u2019s Warsh holds hawkish line as inflation outlook shows signs of relief",
+      "url": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-09T22:23:37+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "d476e99ea30a3284",
+      "title": "AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says",
+      "url": "https://www.coindesk.com/policy/2026/12/09/ai-threat-isn-t-immediate-but-companies-and-networks-should-be-moving-to-pqc-compliance-cisa-official-says",
+      "source": "CoinDesk",
+      "published_at": "2026-12-09T22:19:59+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "bbc6b1c79ad068f4",
+      "title": "Cypherpunk moves to shore up share price with reverse stock split",
+      "url": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-09T21:19:34+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "b88463001e9701de",
+      "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
+      "url": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-09T20:54:53+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "b86b0df4f3304a9e",
+      "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
+      "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-09T19:05:45+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "8855bc9babf29b29",
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source": "Federal Reserve",
+      "published_at": "2026-12-09T19:00:00+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "0d24312979791744",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "source": "Federal Reserve",
+      "published_at": "2026-12-09T19:00:00+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "f3a8234fa4d4210b",
+      "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
+      "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
+      "source": "CoinDesk",
+      "published_at": "2026-12-09T18:59:39+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "55569de602406593",
+      "title": "Lagarde calls digital euro \u2018much better\u2019 than stablecoins as EU talks advance",
+      "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-09T18:50:41+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "78dea8d59ad8be7e",
+      "title": "Bitcoin and Ethereum\u2019s quantum race will heat up in 2027. Here\u2019s what insiders expect",
+      "url": "https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect",
+      "source": "CoinDesk",
+      "published_at": "2026-12-09T18:35:33+00:00",
+      "symbols": [
+        "BTC",
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "074841fab44be142",
+      "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
+      "url": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-09T18:21:30+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "62fcbc403b189174",
+      "title": "Crypto exchanges want to replace your bank. They\u2019re building competing \u2018super apps\u2019 in 2027",
+      "url": "https://www.coindesk.com/business/2026/12/09/crypto-exchanges-want-to-replace-your-bank-they-re-building-competing-super-apps-in-2027",
+      "source": "CoinDesk",
+      "published_at": "2026-12-09T17:40:23+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "7802d78812f01c81",
+      "title": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board",
+      "url": "https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board",
+      "source": "CoinDesk",
+      "published_at": "2026-12-09T17:23:14+00:00",
+      "symbols": [
+        "SOL"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "b0f6786334cad3f2",
+      "title": "Wall Street already has the customers crypto wants",
+      "url": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-09T17:21:03+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "4c7a3b55759e35c9",
+      "title": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
+      "url": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth",
+      "source": "CoinDesk",
+      "published_at": "2026-12-09T17:14:15+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "bc98c676c7bf8e7e",
+      "title": "How parody of Cloudflare's CEO's tweets spiraled into speculation of a security breach",
+      "url": "https://www.coindesk.com/business/2026/12/09/how-parody-of-cloudflare-s-ceo-s-tweets-spiraled-into-speculation-of-a-security-breach",
+      "source": "CoinDesk",
+      "published_at": "2026-12-09T17:09:04+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "e0f2fb990cbe3d44",
+      "title": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
+      "url": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls",
+      "source": "CoinDesk",
+      "published_at": "2026-12-09T17:01:14+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "133e69830e2f790e",
+      "title": "Crypto Long & Short: Crypto had a head start on last week\u2019s security scare",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/09/crypto-long-and-short-crypto-had-a-head-start-on-last-week-s-security-scare",
+      "source": "CoinDesk",
+      "published_at": "2026-12-09T16:34:25+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "c91f762010c86352",
+      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
+      "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-09T16:27:50+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "fa59a52675a2efe2",
+      "title": "Polymarket says secured funds and pledges top fundraising target",
+      "url": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-09T14:41:15+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "9efd452fa877c828",
+      "title": "Google researchers\u2019 Bitcoin quantum attack scenario needs up to 37 machines",
+      "url": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-09T14:16:46+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
       "id": "789eda3f39a11b81",
-      "title": "Bitcoin\u2019s race to PQAI: Will it upgrade in time?",
+      "title": "Bitcoin\u2019s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
       "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-09T13:30:00+00:00",
@@ -34,12 +286,14 @@
       "topic": "Market context"
     },
     {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "id": "c71b8ea9993ef106",
+      "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published_at": "2026-12-09T13:24:23+00:00",
-      "symbols": [],
+      "published_at": "2026-12-09T13:30:00+00:00",
+      "symbols": [
+        "ETH"
+      ],
       "topic": "Market context"
     },
     {
@@ -55,7 +309,7 @@
     },
     {
       "id": "8af43c1fbb032a65",
-      "title": "Live updates: Bitcoin challenges $50,000 ahead of Fed rate hike",
+      "title": "Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases",
       "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
       "source": "CoinDesk",
       "published_at": "2026-12-09T13:02:02+00:00",
@@ -146,13 +400,11 @@
     },
     {
       "id": "279b1df4ae88bbad",
-      "title": "Fed is about to make a big mistake, experts say. Bitcoin tops $48,000",
+      "title": "Fed is about to make a big mistake, experts say",
       "url": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
       "source": "CoinDesk",
       "published_at": "2026-12-09T10:19:09+00:00",
-      "symbols": [
-        "BTC"
-      ],
+      "symbols": [],
       "topic": "Policy / macro"
     },
     {
@@ -258,227 +510,9 @@
         "ZEC"
       ],
       "topic": "Market context"
-    },
-    {
-      "id": "abe2664f0b990193",
-      "title": "Anthropic\u2019s Claude can no longer be used to break widely used encryption",
-      "url": "https://www.coindesk.com/tech/2026/12/09/anthropic-s-claude-can-no-longer-be-used-to-break-widely-used-encryption",
-      "source": "CoinDesk",
-      "published_at": "2026-12-09T04:25:33+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "20269b6f2110e92f",
-      "title": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet",
-      "url": "https://www.coindesk.com/markets/2026/12/09/how-a-50-btc-transfer-sparked-a-dispute-over-polymarket-s-usd21-million-satoshi-moves-bitcoin-bet",
-      "source": "CoinDesk",
-      "published_at": "2026-12-09T04:14:03+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "6529630b6c14b1ef",
-      "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
-      "url": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-09T03:20:41+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "add4674f89c04dae",
-      "title": "U.S. derivatives agency aims to shield blockchain developers with pending proposal",
-      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
-      "source": "CoinDesk",
-      "published_at": "2026-12-09T02:17:02+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "8ce9bad9aec64b0d",
-      "title": "Anthropic restricts frontier AI models from code-breaking research",
-      "url": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-09T01:27:31+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "ddc571dab27ff861",
-      "title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
-      "url": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
-      "source": "CoinDesk",
-      "published_at": "2026-12-08T23:40:16+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "60a8f1cd57d723bc",
-      "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
-      "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-08T23:35:03+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "f95960ba7f34ef7f",
-      "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
-      "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
-      "source": "CoinDesk",
-      "published_at": "2026-12-08T22:50:56+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "79bd8a3f08381857",
-      "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
-      "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-08T21:19:13+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "8e0c7489114c4c23",
-      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-      "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-08T19:36:24+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "a3d1fcf32930a381",
-      "title": "Crypto\u2019s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
-      "url": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027",
-      "source": "CoinDesk",
-      "published_at": "2026-12-08T18:29:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "ec71a1e6b41730a9",
-      "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-      "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-08T18:14:25+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "03fc43e301f7a2e8",
-      "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
-      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
-      "source": "CoinDesk",
-      "published_at": "2026-12-08T17:07:13+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "0c7e70d4fe3e6c11",
-      "title": "Bitcoin consolidates near $47K as traders await Fed\u2019s tone on rates",
-      "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-08T17:01:59+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "2db5ab19ba8e649a",
-      "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
-      "url": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
-      "source": "CoinDesk",
-      "published_at": "2026-12-08T16:30:22+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "de005fe53d6f18e0",
-      "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
-      "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-08T16:18:59+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "33f0fb25af37b6ff",
-      "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
-      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
-      "source": "CoinDesk",
-      "published_at": "2026-12-08T15:52:56+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "30649b36c309f7c0",
-      "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-      "url": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-08T15:43:28+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "4c8fdc205610b543",
-      "title": "Beyond bitcoin: How Wall Street\u2019s biggest firms are shaping their crypto plans for 2027",
-      "url": "https://www.coindesk.com/business/2026/12/08/beyond-bitcoin-how-wall-street-s-biggest-firms-are-shaping-their-crypto-plans-for-2027",
-      "source": "CoinDesk",
-      "published_at": "2026-12-08T15:30:25+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "fcdfe12868860d2f",
-      "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
-      "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-08T15:29:27+00:00",
-      "symbols": [],
-      "topic": "Security / operations"
-    },
-    {
-      "id": "9c3009c9e78b6d8a",
-      "title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
-      "url": "https://www.coindesk.com/policy/2026/12/08/the-crypto-congress-honeymoon-is-over-next-up-in-2027-scrutiny",
-      "source": "CoinDesk",
-      "published_at": "2026-12-08T14:21:33+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "f875b73dbd0b9f1e",
-      "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
-      "url": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-08T14:20:01+00:00",
-      "symbols": [],
-      "topic": "Market context"
     }
   ],
   "events": [
-    {
-      "title": "FOMC meeting",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-09",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "source": "Federal Reserve",
-      "note": "Scheduled meeting dates; outcome unknown. Verify release time at source."
-    },
     {
       "title": "FOMC meeting",
       "start_date": "2027-01-26",
