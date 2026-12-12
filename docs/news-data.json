@@ -1,34 +1,85 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-12T03:38:36.304475+00:00",
+  "fetched_at": "2026-12-12T18:56:37.672078+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-12T03:38:36.304475+00:00",
-      "recent_count": 16
+      "checked_at": "2026-12-12T18:56:37.672078+00:00",
+      "recent_count": 8
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-12T03:38:36.304475+00:00",
-      "recent_count": 14
+      "checked_at": "2026-12-12T18:56:37.672078+00:00",
+      "recent_count": 7
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-12T03:38:36.304475+00:00",
+      "checked_at": "2026-12-12T18:56:37.672078+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
     {
-      "id": "bec7ef08ca2fbba2",
-      "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
-      "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+      "id": "ba117c4fdb409399",
+      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+      "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
       "source": "CoinDesk",
-      "published_at": "2026-12-11T23:38:01+00:00",
+      "published_at": "2026-12-12T18:55:27+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "b0605348e1342c6a",
+      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+      "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+      "source": "CoinDesk",
+      "published_at": "2026-12-12T17:43:48+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "d745298b6c53eb8b",
+      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+      "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+      "source": "CoinDesk",
+      "published_at": "2026-12-12T17:16:39+00:00",
       "symbols": [],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "38db87aa01df3860",
+      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+      "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+      "source": "CoinDesk",
+      "published_at": "2026-12-12T16:55:48+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "be74ffa64da17c27",
+      "title": "A 'Darwinian market' is coming, and Fed is the reason",
+      "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+      "source": "CoinDesk",
+      "published_at": "2026-12-12T15:00:00+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "7796255494384171",
+      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+      "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+      "source": "CoinDesk",
+      "published_at": "2026-12-12T13:38:00+00:00",
+      "symbols": [
+        "BTC"
+      ],
       "topic": "Market context"
     },
     {
@@ -36,7 +87,45 @@
       "title": "Here\u2019s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published_at": "2026-12-11T21:57:21+00:00",
+      "published_at": "2026-12-12T13:19:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "181ba37cdaf4fd8e",
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-12T12:02:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "e5db60a1c915440b",
+      "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
+      "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-12T09:13:00+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "402d4cbd259602a6",
+      "title": "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says",
+      "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-12T06:44:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "bec7ef08ca2fbba2",
+      "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
+      "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+      "source": "CoinDesk",
+      "published_at": "2026-12-11T23:38:01+00:00",
       "symbols": [],
       "topic": "Market context"
     },
@@ -73,252 +162,6 @@
       "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
       "source": "CoinDesk",
       "published_at": "2026-12-11T19:29:53+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "edff49c25088d9ce",
-      "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-      "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-11T17:43:44+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "f023e3bf72bf0079",
-      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-      "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-11T17:05:44+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "a8f9bac5503fa2e1",
-      "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
-      "url": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
-      "source": "CoinDesk",
-      "published_at": "2026-12-11T16:03:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "8bbb2bfd7c47aa57",
-      "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
-      "url": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
-      "source": "CoinDesk",
-      "published_at": "2026-12-11T15:54:34+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "eb36bb657e30def3",
-      "title": "Onchain perps are bound for a 2027 boom \u2014 via Wall Street\u2019s rails, and with liquidity risks included",
-      "url": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
-      "source": "CoinDesk",
-      "published_at": "2026-12-11T15:24:33+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "028c44905c06cdb7",
-      "title": "Reports of bitcoin's death have always been greatly exaggerated",
-      "url": "https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated",
-      "source": "CoinDesk",
-      "published_at": "2026-12-11T14:45:41+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "364c71fb74db2fee",
-      "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-      "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-11T13:15:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "41fc50f82416eac2",
-      "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
-      "url": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-11T12:41:31+00:00",
-      "symbols": [
-        "ZEC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "10a1a0d206200dc3",
-      "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
-      "source": "CoinDesk",
-      "published_at": "2026-12-11T12:15:38+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "28b6c6c8d209345d",
-      "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-      "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-11T11:52:08+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "6b30b9800c142728",
-      "title": "THORChain proposal offers nodes a way to turn away illicit funds",
-      "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-11T11:08:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "1f45e8d78ccd39b3",
-      "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
-      "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
-      "source": "CoinDesk",
-      "published_at": "2026-12-11T11:02:33+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "556c8d7ff79e85f0",
-      "title": "Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow",
-      "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
-      "source": "CoinDesk",
-      "published_at": "2026-12-11T10:27:34+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "b633c080fa918f79",
-      "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
-      "url": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-11T10:02:35+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "719add394579a076",
-      "title": "Washington state judge rules Coinbase staking is not a security",
-      "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-11T09:14:53+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "fbabb598a629c0e2",
-      "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
-      "url": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-11T07:58:36+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "88b0a859fa5f6a25",
-      "title": "Zcash\u2019s quantum-resistant payment upgrade goes live on official testnet",
-      "url": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet",
-      "source": "CoinDesk",
-      "published_at": "2026-12-11T06:52:49+00:00",
-      "symbols": [
-        "ZEC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "951035d98f6f790e",
-      "title": "No one is immune: New Zealand central bank pulls website offline, citing vulnerabilities",
-      "url": "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
-      "source": "CoinDesk",
-      "published_at": "2026-12-11T06:42:11+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "5fc463cfe13d8d6b",
-      "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
-      "url": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
-      "source": "CoinDesk",
-      "published_at": "2026-12-11T06:06:46+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "dc8eabc5ce9f65c7",
-      "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
-      "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
-      "source": "CoinDesk",
-      "published_at": "2026-12-11T05:50:37+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "51666f4681e5a4d7",
-      "title": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
-      "url": "https://www.coindesk.com/markets/2026/12/11/japan-s-sbi-faces-usd100-million-paper-loss-on-xrp-treasury-firm-evernorth",
-      "source": "CoinDesk",
-      "published_at": "2026-12-11T05:31:40+00:00",
-      "symbols": [
-        "XRP"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "be0d2171400119f1",
-      "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
-      "url": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
-      "source": "CoinDesk",
-      "published_at": "2026-12-11T05:09:14+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "7b23d7e3eebd1edf",
-      "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
-      "url": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
-      "source": "CoinDesk",
-      "published_at": "2026-12-11T05:08:46+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "29401afc60d94977",
-      "title": "Anthropic warns it may be unable to stop AI from deploying itself",
-      "url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-11T03:51:23+00:00",
       "symbols": [],
       "topic": "Market context"
     }
