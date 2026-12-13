@@ -1,27 +1,38 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-12T18:56:37.672078+00:00",
+  "fetched_at": "2026-12-13T07:54:31.055058+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-12T18:56:37.672078+00:00",
-      "recent_count": 8
+      "checked_at": "2026-12-13T07:54:31.055058+00:00",
+      "recent_count": 6
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-12T18:56:37.672078+00:00",
-      "recent_count": 7
+      "checked_at": "2026-12-13T07:54:31.055058+00:00",
+      "recent_count": 4
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-12T18:56:37.672078+00:00",
+      "checked_at": "2026-12-13T07:54:31.055058+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "df6710ddd0ef8e27",
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-13T07:07:00+00:00",
+      "symbols": [
+        "SOL"
+      ],
+      "topic": "Security / operations"
+    },
     {
       "id": "ba117c4fdb409399",
       "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
@@ -109,60 +120,6 @@
       "symbols": [
         "BTC"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "402d4cbd259602a6",
-      "title": "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says",
-      "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-12T06:44:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "bec7ef08ca2fbba2",
-      "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
-      "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
-      "source": "CoinDesk",
-      "published_at": "2026-12-11T23:38:01+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "f47c7a8be830c945",
-      "title": "US lawmaker moves to block CFTC\u2019s prediction market framework",
-      "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-11T21:52:25+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "e52c1b0541504378",
-      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-      "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-11T21:32:38+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "b9f97b8ec64b9174",
-      "title": "Ledger finds 7 more apps affected by private key vulnerability",
-      "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-11T19:59:39+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "0f8b7a6eeeb75b9f",
-      "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
-      "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
-      "source": "CoinDesk",
-      "published_at": "2026-12-11T19:29:53+00:00",
-      "symbols": [],
       "topic": "Market context"
     }
   ],
