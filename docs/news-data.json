@@ -1,27 +1,116 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-13T07:54:31.055058+00:00",
+  "fetched_at": "2026-12-13T23:30:05.026143+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-13T07:54:31.055058+00:00",
-      "recent_count": 6
+      "checked_at": "2026-12-13T23:30:05.026143+00:00",
+      "recent_count": 5
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-13T07:54:31.055058+00:00",
-      "recent_count": 4
+      "checked_at": "2026-12-13T23:30:05.026143+00:00",
+      "recent_count": 5
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-13T07:54:31.055058+00:00",
+      "checked_at": "2026-12-13T23:30:05.026143+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "3793577bf2960b47",
+      "title": "Vitalik \u2018not selling,\u2019 OG Bitcoin devs back urgent fork and P-521: Hodler\u2019s Digest",
+      "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-13T23:16:27+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "cf7e35b0a717550e",
+      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+      "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+      "source": "CoinDesk",
+      "published_at": "2026-12-13T19:30:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "54c99493ebad62dc",
+      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+      "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+      "source": "CoinDesk",
+      "published_at": "2026-12-13T17:56:09+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "ca978c54042e3b6a",
+      "title": "Bitcoin\u2019s security scare raises a question for Wall Street\u2019s tokenized stocks",
+      "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+      "source": "CoinDesk",
+      "published_at": "2026-12-13T17:32:11+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "37996659f7cf7c15",
+      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+      "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+      "source": "CoinDesk",
+      "published_at": "2026-12-13T15:31:17+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "bb6d0a93e36e8af8",
+      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+      "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+      "source": "CoinDesk",
+      "published_at": "2026-12-13T15:29:42+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-13T14:25:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "5014ccf46ae54f84",
+      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+      "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-13T12:15:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "390fdab61302324c",
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-13T10:11:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "df6710ddd0ef8e27",
       "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
@@ -32,95 +121,6 @@
         "SOL"
       ],
       "topic": "Security / operations"
-    },
-    {
-      "id": "ba117c4fdb409399",
-      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-      "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-      "source": "CoinDesk",
-      "published_at": "2026-12-12T18:55:27+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "b0605348e1342c6a",
-      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-      "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
-      "source": "CoinDesk",
-      "published_at": "2026-12-12T17:43:48+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "d745298b6c53eb8b",
-      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-      "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
-      "source": "CoinDesk",
-      "published_at": "2026-12-12T17:16:39+00:00",
-      "symbols": [],
-      "topic": "Security / operations"
-    },
-    {
-      "id": "38db87aa01df3860",
-      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
-      "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
-      "source": "CoinDesk",
-      "published_at": "2026-12-12T16:55:48+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "be74ffa64da17c27",
-      "title": "A 'Darwinian market' is coming, and Fed is the reason",
-      "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
-      "source": "CoinDesk",
-      "published_at": "2026-12-12T15:00:00+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "7796255494384171",
-      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-      "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-      "source": "CoinDesk",
-      "published_at": "2026-12-12T13:38:00+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-12T13:19:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "181ba37cdaf4fd8e",
-      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-      "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-12T12:02:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "e5db60a1c915440b",
-      "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
-      "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-12T09:13:00+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
     }
   ],
   "events": [
