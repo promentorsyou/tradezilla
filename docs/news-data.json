@@ -1,33 +1,270 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-14T10:57:53.250777+00:00",
+  "fetched_at": "2026-12-15T08:29:20.191180+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-14T10:57:53.250777+00:00",
-      "recent_count": 12
+      "checked_at": "2026-12-15T08:29:20.191180+00:00",
+      "recent_count": 14
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-14T10:57:53.250777+00:00",
-      "recent_count": 8
+      "checked_at": "2026-12-15T08:29:20.191180+00:00",
+      "recent_count": 16
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-14T10:57:53.250777+00:00",
+      "checked_at": "2026-12-15T08:29:20.191180+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "12737724d630dd5c",
+      "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
+      "url": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
+      "source": "CoinDesk",
+      "published_at": "2026-12-15T07:53:16+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "c8e041dbd68442b1",
+      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+      "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-15T07:49:13+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-15T05:43:28+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "0f76301dbf470abe",
+      "title": "\u2018Rip that bandaid off\u2019: Vitalik Buterin pitches 160-bit Ethereum security",
+      "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-15T05:38:11+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "e08f51902015473a",
+      "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+      "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
+      "source": "CoinDesk",
+      "published_at": "2026-12-15T04:42:43+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "25bd2c11193a24af",
+      "title": "US states sue to block CFTC\u2019s new prediction market rule",
+      "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-15T01:43:07+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "d36f1fa3ed1abf19",
+      "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+      "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-14T23:39:02+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "83085963476c1f3e",
+      "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
+      "url": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
+      "source": "CoinDesk",
+      "published_at": "2026-12-14T23:13:16+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "b4c39366e95c9e22",
+      "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+      "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-14T22:29:25+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "2cd5e1d5b0bf3fc6",
+      "title": "US regulator kicks off stablecoin licensing under new federal rules",
+      "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-14T21:51:41+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "ceb94e9edb17a4dd",
+      "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+      "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-14T21:27:06+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "79f0c70b26c534ba",
+      "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+      "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-14T20:08:57+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "a112bc33cef899ad",
+      "title": "Drift\u2019s $150M recovery plan falls apart as successor exchange shuts down",
+      "url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-14T18:18:19+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "9b2c077360f596c6",
+      "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+      "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+      "source": "CoinDesk",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "ec80d13f1421fe6c",
+      "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+      "url": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-14T17:27:42+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "ed6b0b307f92e3c1",
+      "title": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
+      "url": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
+      "source": "CoinDesk",
+      "published_at": "2026-12-14T16:45:07+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "abe2a49af47b46ab",
+      "title": "In the age of AI, cryptography cannot stand still",
+      "url": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
+      "source": "CoinDesk",
+      "published_at": "2026-12-14T16:33:08+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "2f73b974d04762ae",
+      "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
+      "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
+      "source": "CoinDesk",
+      "published_at": "2026-12-14T15:09:46+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "20d181fcafedcd61",
+      "title": "Crypto\u2019s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
+      "url": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
+      "source": "CoinDesk",
+      "published_at": "2026-12-14T14:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "dab0596c91107176",
+      "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
+      "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-14T13:22:54+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "8218aa3b7f551275",
+      "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
+      "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-14T13:00:03+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "982c28b3d7f2b963",
+      "title": "The bond market is trying to tell us something. Risk assets may not like it",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
+      "source": "CoinDesk",
+      "published_at": "2026-12-14T12:15:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "20079c79fad761df",
+      "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
+      "url": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
+      "source": "CoinDesk",
+      "published_at": "2026-12-14T12:14:44+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "dac3f57bc4b073c4",
+      "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
+      "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-14T11:49:54+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "8ea3f24f4ee248f3",
       "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
       "url": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
       "source": "CoinDesk",
       "published_at": "2026-12-14T10:54:44+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "f9862d2fb8dd6646",
+      "title": "Bitwise lines up 10 crypto ETPs for Italy\u2019s retail market",
+      "url": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-14T10:50:07+00:00",
       "symbols": [],
       "topic": "Market context"
     },
@@ -53,7 +290,7 @@
     },
     {
       "id": "ac8c96fcbd8aca59",
-      "title": "Bitcoin slips below $47,000 after snapping a 9-week losing streak",
+      "title": "Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly",
       "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
       "source": "CoinDesk",
       "published_at": "2026-12-14T10:09:04+00:00",
@@ -68,163 +305,6 @@
       "url": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
       "source": "CoinDesk",
       "published_at": "2026-12-14T09:14:58+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "5971b9015e7e76da",
-      "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
-      "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-14T08:13:59+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "f6e7d7459410d7c5",
-      "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
-      "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
-      "source": "CoinDesk",
-      "published_at": "2026-12-14T07:54:15+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "7f0db23f0c9339ea",
-      "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-      "url": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-14T07:36:02+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "8e59302b97a12689",
-      "title": "Bitcoin\u2019s forced selling is over, says analyst who called the crash from $126,000",
-      "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
-      "source": "CoinDesk",
-      "published_at": "2026-12-14T06:29:54+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-14T05:54:37+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "e30edc7c0953721d",
-      "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
-      "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
-      "source": "CoinDesk",
-      "published_at": "2026-12-14T05:16:13+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "743b6111a930b637",
-      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-      "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-14T02:25:13+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "9145b004567e5641",
-      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-      "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-14T00:02:43+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "3793577bf2960b47",
-      "title": "Vitalik \u2018not selling,\u2019 OG Bitcoin devs back urgent fork and P-521: Hodler\u2019s Digest",
-      "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-13T23:16:27+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "cf7e35b0a717550e",
-      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
-      "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
-      "source": "CoinDesk",
-      "published_at": "2026-12-13T19:30:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "54c99493ebad62dc",
-      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
-      "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-      "source": "CoinDesk",
-      "published_at": "2026-12-13T17:56:09+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "ca978c54042e3b6a",
-      "title": "Bitcoin\u2019s security scare raises a question for Wall Street\u2019s tokenized stocks",
-      "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
-      "source": "CoinDesk",
-      "published_at": "2026-12-13T17:32:11+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "37996659f7cf7c15",
-      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-      "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
-      "source": "CoinDesk",
-      "published_at": "2026-12-13T15:31:17+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "bb6d0a93e36e8af8",
-      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-      "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-      "source": "CoinDesk",
-      "published_at": "2026-12-13T15:29:42+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "5014ccf46ae54f84",
-      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-      "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-13T12:15:00+00:00",
       "symbols": [],
       "topic": "Market context"
     }
