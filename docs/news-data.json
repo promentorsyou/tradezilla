@@ -1,27 +1,45 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-16T22:36:33.418066+00:00",
+  "fetched_at": "2026-12-17T02:48:09.983508+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-16T22:36:33.418066+00:00",
+      "checked_at": "2026-12-17T02:48:09.983508+00:00",
       "recent_count": 14
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-16T22:36:33.418066+00:00",
-      "recent_count": 16
+      "checked_at": "2026-12-17T02:48:09.983508+00:00",
+      "recent_count": 17
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-16T22:36:33.418066+00:00",
+      "checked_at": "2026-12-17T02:48:09.983508+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "23d34233f8cf1f36",
+      "title": "SEC staff says certain DeFi lending activities don\u2019t require registration",
+      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-17T00:44:15+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "981e55d0e48305df",
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-16T23:54:23+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "552e43ae5e35357a",
       "title": "Here\u2019s what happened in crypto today",
@@ -306,17 +324,6 @@
       "published_at": "2026-12-16T03:20:01+00:00",
       "symbols": [
         "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "4a3d79751cbb60bc",
-      "title": "Rushing to quantum-safe wallets isn\u2019t worth the risk, Ethereum dev says",
-      "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-16T01:55:33+00:00",
-      "symbols": [
-        "ETH"
       ],
       "topic": "Market context"
     }
