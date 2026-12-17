@@ -1,27 +1,145 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-17T08:57:18.667365+00:00",
+  "fetched_at": "2026-12-17T15:42:41.268081+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-17T08:57:18.667365+00:00",
-      "recent_count": 14
+      "checked_at": "2026-12-17T15:42:41.268081+00:00",
+      "recent_count": 11
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-17T08:57:18.667365+00:00",
-      "recent_count": 15
+      "checked_at": "2026-12-17T15:42:41.268081+00:00",
+      "recent_count": 18
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-17T08:57:18.667365+00:00",
+      "checked_at": "2026-12-17T15:42:41.268081+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "cf764b22d5096282",
+      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+      "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-17T14:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-17T13:20:38+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "9d399698f50450c0",
+      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+      "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-17T13:13:17+00:00",
+      "symbols": [],
+      "topic": "Flows / liquidity"
+    },
+    {
+      "id": "edf6f9f7949a8edc",
+      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+      "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+      "source": "CoinDesk",
+      "published_at": "2026-12-17T13:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "6f84f5b7d1cc9a52",
+      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+      "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-17T13:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "c07845d2b32403ad",
+      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+      "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-17T12:30:46+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "69d682b85a68db40",
+      "title": "Bitcoin's scariest signal is here and it has a bullish history",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+      "source": "CoinDesk",
+      "published_at": "2026-12-17T12:22:17+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "ee56c2c347e03a70",
+      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+      "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-17T11:39:11+00:00",
+      "symbols": [
+        "SOL"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "6edba6ba02a1e198",
+      "title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
+      "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+      "source": "CoinDesk",
+      "published_at": "2026-12-17T11:06:15+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "eb5fbc0cd63a0adc",
+      "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+      "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-17T10:51:54+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "06957825159afbf5",
+      "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+      "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
+      "source": "CoinDesk",
+      "published_at": "2026-12-17T09:38:54+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "35b64adecb1ebc63",
+      "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+      "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-17T09:26:02+00:00",
+      "symbols": [
+        "ZEC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "141008f3c6c64109",
       "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
@@ -31,15 +149,6 @@
       "symbols": [
         "BTC"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T06:00:00+00:00",
-      "symbols": [],
       "topic": "Market context"
     },
     {
@@ -192,117 +301,6 @@
       "source": "CoinDesk",
       "published_at": "2026-12-16T16:00:00+00:00",
       "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "ac0016863f94407b",
-      "title": "Bitcoin's obituaries are back, and that's a good thing",
-      "url": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
-      "source": "CoinDesk",
-      "published_at": "2026-12-16T14:00:00+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "9f87cdeb77c19848",
-      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-      "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-16T13:15:00+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "36ac5ef2e0261489",
-      "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
-      "url": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
-      "source": "CoinDesk",
-      "published_at": "2026-12-16T13:13:29+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "5035040a3095a1da",
-      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-      "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-16T13:05:34+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "6568b3329263fbe0",
-      "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
-      "url": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
-      "source": "CoinDesk",
-      "published_at": "2026-12-16T13:00:00+00:00",
-      "symbols": [],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "43a5500b4b48e96c",
-      "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-      "source": "CoinDesk",
-      "published_at": "2026-12-16T12:21:44+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "80f856f1cfd24114",
-      "title": "Live updates: Bitcoin recovers from worst levels as stocks post big gains",
-      "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
-      "source": "CoinDesk",
-      "published_at": "2026-12-16T12:01:03+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "6bb091734cf9329a",
-      "title": "China's 10-year yield hits record low, and Bank of America flags recession risk",
-      "url": "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk",
-      "source": "CoinDesk",
-      "published_at": "2026-12-16T11:05:11+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "edadff502bfbf363",
-      "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
-      "url": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide",
-      "source": "CoinDesk",
-      "published_at": "2026-12-16T10:45:46+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "ebaf0c0a0946b68e",
-      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-      "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-16T10:26:07+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "afb937adfca08289",
-      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-      "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-16T10:05:34+00:00",
-      "symbols": [
-        "BTC"
-      ],
       "topic": "Market context"
     }
   ],
