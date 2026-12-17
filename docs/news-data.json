@@ -1,27 +1,83 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-17T15:42:41.268081+00:00",
+  "fetched_at": "2026-12-17T20:00:11.821287+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-17T15:42:41.268081+00:00",
-      "recent_count": 11
+      "checked_at": "2026-12-17T20:00:11.821287+00:00",
+      "recent_count": 9
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-17T15:42:41.268081+00:00",
+      "checked_at": "2026-12-17T20:00:11.821287+00:00",
       "recent_count": 18
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-17T15:42:41.268081+00:00",
+      "checked_at": "2026-12-17T20:00:11.821287+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "d10a8e0b0b49b55a",
+      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-17T18:45:33+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "168b390388c88cd3",
+      "title": "Coinbase\u2019s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+      "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+      "source": "CoinDesk",
+      "published_at": "2026-12-17T18:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "7107fe8fb713f882",
+      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+      "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-17T17:35:38+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "697124b89eb1b809",
+      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+      "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-17T17:12:06+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "a04b11fcafd9c273",
+      "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+      "source": "CoinDesk",
+      "published_at": "2026-12-17T16:11:38+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "a9e8aa329331f8be",
+      "title": "EU cuts off Kyrgyzstan\u2019s entire crypto sector in latest Russia sanctions package",
+      "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+      "source": "CoinDesk",
+      "published_at": "2026-12-17T16:09:17+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "cf764b22d5096282",
       "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
@@ -222,84 +278,6 @@
       "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-16T20:20:56+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "2567dddfe7eee686",
-      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-      "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-16T18:54:11+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "62486c858f728c90",
-      "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
-      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
-      "source": "CoinDesk",
-      "published_at": "2026-12-16T18:50:08+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "9bb723a968cd7bc7",
-      "title": "For the first time in three years, bitcoin is falling harder than other coins",
-      "url": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
-      "source": "CoinDesk",
-      "published_at": "2026-12-16T18:22:25+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "660396c44fcd173e",
-      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-      "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-16T18:17:25+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "1cbb44045f1ab576",
-      "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
-      "url": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
-      "source": "CoinDesk",
-      "published_at": "2026-12-16T17:53:34+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "37f038ce06408bc0",
-      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-      "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-16T16:24:15+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "6e2fb3ed0fc59b68",
-      "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
-      "url": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
-      "source": "CoinDesk",
-      "published_at": "2026-12-16T16:01:47+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "45c80ec5bcaef0f8",
-      "title": "Crypto Long & Short: Pre-IPO perpetuals called Anthropic\u2019s open within 0.2%",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
-      "source": "CoinDesk",
-      "published_at": "2026-12-16T16:00:00+00:00",
       "symbols": [],
       "topic": "Market context"
     }
