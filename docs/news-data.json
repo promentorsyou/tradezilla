@@ -1,27 +1,93 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-17T20:00:11.821287+00:00",
+  "fetched_at": "2026-12-17T23:31:31.307302+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-17T20:00:11.821287+00:00",
-      "recent_count": 9
+      "checked_at": "2026-12-17T23:31:31.307302+00:00",
+      "recent_count": 10
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-17T20:00:11.821287+00:00",
-      "recent_count": 18
+      "checked_at": "2026-12-17T23:31:31.307302+00:00",
+      "recent_count": 19
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-17T20:00:11.821287+00:00",
+      "checked_at": "2026-12-17T23:31:31.307302+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "cfcc3fd5eb2bedfa",
+      "title": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
+      "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-17T22:02:28+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-17T21:59:21+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "5a01b2e7cca8506e",
+      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+      "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+      "source": "CoinDesk",
+      "published_at": "2026-12-17T21:47:02+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "b4ccce4aa1d8d357",
+      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+      "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-17T21:44:08+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "c65ae1879468dd89",
+      "title": "Japan\u2019s megabanks near stablecoin trading approval: Report",
+      "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-17T20:55:43+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "f3092ed9d5352c36",
+      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+      "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+      "source": "CoinDesk",
+      "published_at": "2026-12-17T20:44:33+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "cdc7cef00240114a",
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-17T20:05:06+00:00",
+      "symbols": [
+        "ETH",
+        "SOL"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "d10a8e0b0b49b55a",
       "title": "Russia, Brazil move to close gaps in crypto regulation",
@@ -88,15 +154,6 @@
       "topic": "Market context"
     },
     {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T13:20:38+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
       "id": "9d399698f50450c0",
       "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
       "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -156,7 +213,7 @@
     },
     {
       "id": "6edba6ba02a1e198",
-      "title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
+      "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
       "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
       "source": "CoinDesk",
       "published_at": "2026-12-17T11:06:15+00:00",
@@ -240,44 +297,6 @@
       "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-16T23:54:23+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "7ec787baa70a1c39",
-      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-      "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-16T21:44:46+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "37af3dff99a7cb57",
-      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-      "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-16T21:19:53+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "a581dfff97259d11",
-      "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
-      "url": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
-      "source": "CoinDesk",
-      "published_at": "2026-12-16T21:13:58+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "36901138ad022431",
-      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-      "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-16T20:20:56+00:00",
       "symbols": [],
       "topic": "Market context"
     }
