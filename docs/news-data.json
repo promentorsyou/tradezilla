@@ -1,27 +1,45 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-17T23:31:31.307302+00:00",
+  "fetched_at": "2026-12-18T02:41:02.978640+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-17T23:31:31.307302+00:00",
+      "checked_at": "2026-12-18T02:41:02.978640+00:00",
       "recent_count": 10
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-17T23:31:31.307302+00:00",
+      "checked_at": "2026-12-18T02:41:02.978640+00:00",
       "recent_count": 19
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-17T23:31:31.307302+00:00",
+      "checked_at": "2026-12-18T02:41:02.978640+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "bdbec764cdcf2459",
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T01:45:14+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "ba87208005c96c7a",
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T00:18:02+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "cfcc3fd5eb2bedfa",
       "title": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
@@ -279,24 +297,6 @@
       "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-17T05:14:29+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "23d34233f8cf1f36",
-      "title": "SEC staff says certain DeFi lending activities don\u2019t require registration",
-      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T00:44:15+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "981e55d0e48305df",
-      "title": "Robinhood joins crypto firms seeking US national bank charters",
-      "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-16T23:54:23+00:00",
       "symbols": [],
       "topic": "Market context"
     }
