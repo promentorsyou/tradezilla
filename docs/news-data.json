@@ -1,36 +1,114 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-18T08:50:40.403457+00:00",
+  "fetched_at": "2026-12-18T15:28:37.937587+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-18T08:50:40.403457+00:00",
-      "recent_count": 11
+      "checked_at": "2026-12-18T15:28:37.937587+00:00",
+      "recent_count": 9
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-18T08:50:40.403457+00:00",
-      "recent_count": 19
+      "checked_at": "2026-12-18T15:28:37.937587+00:00",
+      "recent_count": 17
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-18T08:50:40.403457+00:00",
+      "checked_at": "2026-12-18T15:28:37.937587+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
     {
-      "id": "4c2206c8808a9e1f",
-      "title": "BOJ lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
-      "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T14:43:56+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "03d814c4b95cca04",
+      "title": "Bitget secures Dubai license for spot and margin crypto trading",
+      "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T14:35:31+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "2d5dfe382bd9aec9",
+      "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+      "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T13:51:47+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "0506085e1297c3fd",
+      "title": "Bitcoin\u2019s year in summary: More pain, less gain",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
       "source": "CoinDesk",
-      "published_at": "2026-12-18T07:52:10+00:00",
+      "published_at": "2026-12-18T12:22:40+00:00",
       "symbols": [
         "BTC"
       ],
+      "topic": "Market context"
+    },
+    {
+      "id": "ab180b96157d92ef",
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T12:00:07+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "1e43545648d7c0ab",
+      "title": "OKX credits regulated derivatives for its European volume surge",
+      "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T11:03:17+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "56bf09ce3191ae65",
+      "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
+      "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+      "source": "CoinDesk",
+      "published_at": "2026-12-18T10:37:46+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "9ed03646e3ca3866",
+      "title": "Bitcoin developers unveil \u2018Waystone\u2019 to protect BTC from quantum theft",
+      "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T09:54:19+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "4c2206c8808a9e1f",
+      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
+      "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+      "source": "CoinDesk",
+      "published_at": "2026-12-18T07:52:10+00:00",
+      "symbols": [],
       "topic": "Policy / macro"
     },
     {
@@ -43,15 +121,6 @@
         "BTC",
         "ETH"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-18T06:00:00+00:00",
-      "symbols": [],
       "topic": "Market context"
     },
     {
@@ -205,115 +274,6 @@
       "source": "CoinDesk",
       "published_at": "2026-12-17T16:09:17+00:00",
       "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "cf764b22d5096282",
-      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-      "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T14:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "9d399698f50450c0",
-      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-      "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T13:13:17+00:00",
-      "symbols": [],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "edf6f9f7949a8edc",
-      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-      "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-      "source": "CoinDesk",
-      "published_at": "2026-12-17T13:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "6f84f5b7d1cc9a52",
-      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
-      "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T13:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "c07845d2b32403ad",
-      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-      "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T12:30:46+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "69d682b85a68db40",
-      "title": "Bitcoin's scariest signal is here and it has a bullish history",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
-      "source": "CoinDesk",
-      "published_at": "2026-12-17T12:22:17+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "ee56c2c347e03a70",
-      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-      "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T11:39:11+00:00",
-      "symbols": [
-        "SOL"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "6edba6ba02a1e198",
-      "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
-      "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
-      "source": "CoinDesk",
-      "published_at": "2026-12-17T11:06:15+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "eb5fbc0cd63a0adc",
-      "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
-      "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T10:51:54+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "06957825159afbf5",
-      "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-      "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
-      "source": "CoinDesk",
-      "published_at": "2026-12-17T09:38:54+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "35b64adecb1ebc63",
-      "title": "Zcash activates quantum-resistant payments in latest network upgrade",
-      "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T09:26:02+00:00",
-      "symbols": [
-        "ZEC"
-      ],
       "topic": "Market context"
     }
   ],
