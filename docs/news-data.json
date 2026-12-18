@@ -1,27 +1,56 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-18T15:28:37.937587+00:00",
+  "fetched_at": "2026-12-18T19:58:57.424952+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-18T15:28:37.937587+00:00",
-      "recent_count": 9
+      "checked_at": "2026-12-18T19:58:57.424952+00:00",
+      "recent_count": 8
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-18T15:28:37.937587+00:00",
-      "recent_count": 17
+      "checked_at": "2026-12-18T19:58:57.424952+00:00",
+      "recent_count": 15
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-18T15:28:37.937587+00:00",
+      "checked_at": "2026-12-18T19:58:57.424952+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "44e9bee62aa7a37a",
+      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
+      "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
+      "source": "CoinDesk",
+      "published_at": "2026-12-18T19:09:13+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "cf0a15c78b09cabf",
+      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
+      "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
+      "source": "CoinDesk",
+      "published_at": "2026-12-18T19:02:37+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "0cf35f833a51dfa9",
+      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+      "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T17:40:44+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Policy / macro"
+    },
     {
       "id": "552e43ae5e35357a",
       "title": "Here\u2019s what happened in crypto today",
@@ -218,62 +247,6 @@
         "ETH",
         "SOL"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "d10a8e0b0b49b55a",
-      "title": "Russia, Brazil move to close gaps in crypto regulation",
-      "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T18:45:33+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "168b390388c88cd3",
-      "title": "Coinbase\u2019s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-      "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-      "source": "CoinDesk",
-      "published_at": "2026-12-17T18:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "7107fe8fb713f882",
-      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-      "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T17:35:38+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "697124b89eb1b809",
-      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
-      "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T17:12:06+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "a04b11fcafd9c273",
-      "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
-      "source": "CoinDesk",
-      "published_at": "2026-12-17T16:11:38+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "a9e8aa329331f8be",
-      "title": "EU cuts off Kyrgyzstan\u2019s entire crypto sector in latest Russia sanctions package",
-      "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
-      "source": "CoinDesk",
-      "published_at": "2026-12-17T16:09:17+00:00",
-      "symbols": [],
       "topic": "Market context"
     }
   ],
