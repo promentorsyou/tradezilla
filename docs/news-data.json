@@ -1,27 +1,81 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-18T02:41:02.978640+00:00",
+  "fetched_at": "2026-12-18T08:50:40.403457+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-18T02:41:02.978640+00:00",
-      "recent_count": 10
+      "checked_at": "2026-12-18T08:50:40.403457+00:00",
+      "recent_count": 11
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-18T02:41:02.978640+00:00",
+      "checked_at": "2026-12-18T08:50:40.403457+00:00",
       "recent_count": 19
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-18T02:41:02.978640+00:00",
+      "checked_at": "2026-12-18T08:50:40.403457+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "4c2206c8808a9e1f",
+      "title": "BOJ lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+      "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+      "source": "CoinDesk",
+      "published_at": "2026-12-18T07:52:10+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "180c7bd7498b26bc",
+      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T07:24:15+00:00",
+      "symbols": [
+        "BTC",
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T06:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "fc80c4bc5f0b44cc",
+      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+      "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+      "source": "CoinDesk",
+      "published_at": "2026-12-18T05:30:56+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "5714ab53042ebd5f",
+      "title": "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade",
+      "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T04:43:46+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "bdbec764cdcf2459",
       "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
@@ -46,15 +100,6 @@
       "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-17T22:02:28+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T21:59:21+00:00",
       "symbols": [],
       "topic": "Market context"
     },
@@ -269,35 +314,6 @@
       "symbols": [
         "ZEC"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "141008f3c6c64109",
-      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-      "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T08:17:35+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "77735c21a1fe5ba7",
-      "title": "Major privacy coin debuts quantum defenses on its mainnet",
-      "url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
-      "source": "CoinDesk",
-      "published_at": "2026-12-17T05:19:56+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "6156b77afd698914",
-      "title": "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019",
-      "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T05:14:29+00:00",
-      "symbols": [],
       "topic": "Market context"
     }
   ],
