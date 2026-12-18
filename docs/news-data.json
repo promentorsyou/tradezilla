@@ -1,27 +1,83 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-18T19:58:57.424952+00:00",
+  "fetched_at": "2026-12-18T23:32:38.989865+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-18T19:58:57.424952+00:00",
-      "recent_count": 8
+      "checked_at": "2026-12-18T23:32:38.989865+00:00",
+      "recent_count": 6
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-18T19:58:57.424952+00:00",
-      "recent_count": 15
+      "checked_at": "2026-12-18T23:32:38.989865+00:00",
+      "recent_count": 16
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-18T19:58:57.424952+00:00",
+      "checked_at": "2026-12-18T23:32:38.989865+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "182ca08196fce6b4",
+      "title": "Binance restricts KuCoin transactions following EU sanctions",
+      "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T22:05:48+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T21:58:56+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "4fcde2da4ca2a100",
+      "title": "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019",
+      "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T21:31:21+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "df5701d50ff779ec",
+      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T21:09:22+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "e568cd5039d6d5fa",
+      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+      "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T20:49:01+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "319cd91e6e604354",
+      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+      "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-18T20:42:03+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
     {
       "id": "44e9bee62aa7a37a",
       "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
@@ -50,15 +106,6 @@
         "BTC"
       ],
       "topic": "Policy / macro"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-18T14:43:56+00:00",
-      "symbols": [],
-      "topic": "Market context"
     },
     {
       "id": "03d814c4b95cca04",
@@ -111,7 +158,7 @@
     },
     {
       "id": "56bf09ce3191ae65",
-      "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
+      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
       "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
       "source": "CoinDesk",
       "published_at": "2026-12-18T10:37:46+00:00",
@@ -190,63 +237,6 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-18T00:18:02+00:00",
       "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "cfcc3fd5eb2bedfa",
-      "title": "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express",
-      "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T22:02:28+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "5a01b2e7cca8506e",
-      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
-      "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
-      "source": "CoinDesk",
-      "published_at": "2026-12-17T21:47:02+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "b4ccce4aa1d8d357",
-      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-      "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T21:44:08+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "c65ae1879468dd89",
-      "title": "Japan\u2019s megabanks near stablecoin trading approval: Report",
-      "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T20:55:43+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "f3092ed9d5352c36",
-      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-      "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-      "source": "CoinDesk",
-      "published_at": "2026-12-17T20:44:33+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "cdc7cef00240114a",
-      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-      "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-17T20:05:06+00:00",
-      "symbols": [
-        "ETH",
-        "SOL"
-      ],
       "topic": "Market context"
     }
   ],
