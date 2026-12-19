@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-19T02:36:45.155521+00:00",
+  "fetched_at": "2026-12-19T08:34:01.099972+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-19T02:36:45.155521+00:00",
-      "recent_count": 7
+      "checked_at": "2026-12-19T08:34:01.099972+00:00",
+      "recent_count": 5
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-19T02:36:45.155521+00:00",
-      "recent_count": 14
+      "checked_at": "2026-12-19T08:34:01.099972+00:00",
+      "recent_count": 12
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-19T02:36:45.155521+00:00",
+      "checked_at": "2026-12-19T08:34:01.099972+00:00",
       "recent_count": 0
     }
   ],
@@ -184,49 +184,6 @@
       "published_at": "2026-12-18T09:54:19+00:00",
       "symbols": [
         "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "4c2206c8808a9e1f",
-      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-      "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-      "source": "CoinDesk",
-      "published_at": "2026-12-18T07:52:10+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "180c7bd7498b26bc",
-      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-      "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-18T07:24:15+00:00",
-      "symbols": [
-        "BTC",
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "fc80c4bc5f0b44cc",
-      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-      "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-      "source": "CoinDesk",
-      "published_at": "2026-12-18T05:30:56+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "5714ab53042ebd5f",
-      "title": "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade",
-      "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-18T04:43:46+00:00",
-      "symbols": [
-        "ETH"
       ],
       "topic": "Market context"
     }
