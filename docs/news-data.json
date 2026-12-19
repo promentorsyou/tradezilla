@@ -1,27 +1,50 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-19T08:34:01.099972+00:00",
+  "fetched_at": "2026-12-19T14:36:30.516121+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-19T08:34:01.099972+00:00",
+      "checked_at": "2026-12-19T14:36:30.516121+00:00",
       "recent_count": 5
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-19T08:34:01.099972+00:00",
-      "recent_count": 12
+      "checked_at": "2026-12-19T14:36:30.516121+00:00",
+      "recent_count": 7
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-19T08:34:01.099972+00:00",
+      "checked_at": "2026-12-19T14:36:30.516121+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "e006fcb29d4f7851",
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "source": "CoinDesk",
+      "published_at": "2026-12-19T13:00:00+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "d72ea9b9daa7ca76",
+      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "source": "CoinDesk",
+      "published_at": "2026-12-19T12:39:00+00:00",
+      "symbols": [
+        "BTC",
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "77e013516f145c36",
       "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
@@ -115,77 +138,6 @@
         "BTC"
       ],
       "topic": "Policy / macro"
-    },
-    {
-      "id": "03d814c4b95cca04",
-      "title": "Bitget secures Dubai license for spot and margin crypto trading",
-      "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-18T14:35:31+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "2d5dfe382bd9aec9",
-      "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-      "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-18T13:51:47+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "0506085e1297c3fd",
-      "title": "Bitcoin\u2019s year in summary: More pain, less gain",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
-      "source": "CoinDesk",
-      "published_at": "2026-12-18T12:22:40+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "ab180b96157d92ef",
-      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-      "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-18T12:00:07+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "1e43545648d7c0ab",
-      "title": "OKX credits regulated derivatives for its European volume surge",
-      "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-18T11:03:17+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "56bf09ce3191ae65",
-      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-      "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-      "source": "CoinDesk",
-      "published_at": "2026-12-18T10:37:46+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "9ed03646e3ca3866",
-      "title": "Bitcoin developers unveil \u2018Waystone\u2019 to protect BTC from quantum theft",
-      "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-18T09:54:19+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
     }
   ],
   "events": [
