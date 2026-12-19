@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-19T18:48:33.021714+00:00",
+  "fetched_at": "2026-12-19T21:46:01.053399+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-19T18:48:33.021714+00:00",
-      "recent_count": 6
+      "checked_at": "2026-12-19T21:46:01.053399+00:00",
+      "recent_count": 4
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-19T18:48:33.021714+00:00",
-      "recent_count": 6
+      "checked_at": "2026-12-19T21:46:01.053399+00:00",
+      "recent_count": 2
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-19T18:48:33.021714+00:00",
+      "checked_at": "2026-12-19T21:46:01.053399+00:00",
       "recent_count": 0
     }
   ],
@@ -78,62 +78,6 @@
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-18T21:58:56+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "4fcde2da4ca2a100",
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019",
-      "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-18T21:31:21+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "df5701d50ff779ec",
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-18T21:09:22+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "e568cd5039d6d5fa",
-      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-      "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-18T20:49:01+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "319cd91e6e604354",
-      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-18T20:42:03+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "44e9bee62aa7a37a",
-      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-      "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
-      "source": "CoinDesk",
-      "published_at": "2026-12-18T19:09:13+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "cf0a15c78b09cabf",
-      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-      "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-      "source": "CoinDesk",
-      "published_at": "2026-12-18T19:02:37+00:00",
       "symbols": [],
       "topic": "Market context"
     }
