@@ -1,27 +1,54 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-20T10:43:36.474675+00:00",
+  "fetched_at": "2026-12-20T15:52:43.194727+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-20T10:43:36.474675+00:00",
-      "recent_count": 3
+      "checked_at": "2026-12-20T15:52:43.194727+00:00",
+      "recent_count": 0
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-20T10:43:36.474675+00:00",
-      "recent_count": 2
+      "checked_at": "2026-12-20T15:52:43.194727+00:00",
+      "recent_count": 5
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-20T10:43:36.474675+00:00",
+      "checked_at": "2026-12-20T15:52:43.194727+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "9f62d1ffe17e0381",
+      "title": "How the fight against financial crime is helping criminals",
+      "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-20T14:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-20T12:15:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "3258cc31ae9cff12",
+      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-20T11:53:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "70e9c8d4c4468881",
       "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
@@ -40,38 +67,6 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-20T07:43:00+00:00",
       "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "f15fb033cc19d72f",
-      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-      "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-      "source": "CoinDesk",
-      "published_at": "2026-12-19T15:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "e006fcb29d4f7851",
-      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-      "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-      "source": "CoinDesk",
-      "published_at": "2026-12-19T13:00:00+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "d72ea9b9daa7ca76",
-      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-      "source": "CoinDesk",
-      "published_at": "2026-12-19T12:39:00+00:00",
-      "symbols": [
-        "BTC",
-        "ETH"
-      ],
       "topic": "Market context"
     }
   ],
