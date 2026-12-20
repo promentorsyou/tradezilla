@@ -1,27 +1,38 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-20T15:52:43.194727+00:00",
+  "fetched_at": "2026-12-20T19:44:33.182830+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-20T15:52:43.194727+00:00",
+      "checked_at": "2026-12-20T19:44:33.182830+00:00",
       "recent_count": 0
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-20T15:52:43.194727+00:00",
-      "recent_count": 5
+      "checked_at": "2026-12-20T19:44:33.182830+00:00",
+      "recent_count": 6
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-20T15:52:43.194727+00:00",
+      "checked_at": "2026-12-20T19:44:33.182830+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "958623f1882022f7",
+      "title": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-20T19:00:00+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "9f62d1ffe17e0381",
       "title": "How the fight against financial crime is helping criminals",
