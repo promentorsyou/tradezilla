@@ -1,27 +1,123 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-21T17:47:37.769594+00:00",
+  "fetched_at": "2026-12-21T23:50:25.220029+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-21T17:47:37.769594+00:00",
-      "recent_count": 12
+      "checked_at": "2026-12-21T23:50:25.220029+00:00",
+      "recent_count": 13
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-21T17:47:37.769594+00:00",
-      "recent_count": 13
+      "checked_at": "2026-12-21T23:50:25.220029+00:00",
+      "recent_count": 19
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-21T17:47:37.769594+00:00",
+      "checked_at": "2026-12-21T23:50:25.220029+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "01bdbaac8c4fbac6",
+      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+      "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T23:08:15+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T22:20:25+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "190c7e0947a6643e",
+      "title": "US Congress passes bill to ban prediction market bets on war, death",
+      "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T21:40:33+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "17a8e9de2be29273",
+      "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+      "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T21:00:29+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "76d68e8ae56335f8",
+      "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+      "url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
+      "source": "CoinDesk",
+      "published_at": "2026-12-21T20:52:58+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "018f28c8473ce4dc",
+      "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+      "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T20:38:35+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "c798a8b7668a03f7",
+      "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+      "url": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
+      "source": "CoinDesk",
+      "published_at": "2026-12-21T20:34:32+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "7caf93e89eacf488",
+      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+      "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T19:25:26+00:00",
+      "symbols": [
+        "SOL"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "51a1565857b490b5",
+      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+      "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T18:26:41+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "fc17c4cfaa59400a",
+      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+      "url": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T17:42:56+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "baf0df871675b9f8",
       "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
@@ -40,15 +136,6 @@
       "symbols": [
         "ETH"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-21T14:08:40+00:00",
-      "symbols": [],
       "topic": "Market context"
     },
     {
@@ -246,26 +333,6 @@
       "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
       "source": "CoinDesk",
       "published_at": "2026-12-21T00:22:02+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "a1603e6fed6be8b3",
-      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-      "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-      "source": "CoinDesk",
-      "published_at": "2026-12-20T22:21:27+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "958623f1882022f7",
-      "title": "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-      "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-20T19:00:00+00:00",
       "symbols": [
         "BTC"
       ],
