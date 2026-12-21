@@ -1,33 +1,191 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-21T07:57:29.210973+00:00",
+  "fetched_at": "2026-12-21T17:47:37.769594+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-21T07:57:29.210973+00:00",
-      "recent_count": 5
+      "checked_at": "2026-12-21T17:47:37.769594+00:00",
+      "recent_count": 12
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-21T07:57:29.210973+00:00",
-      "recent_count": 7
+      "checked_at": "2026-12-21T17:47:37.769594+00:00",
+      "recent_count": 13
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-21T07:57:29.210973+00:00",
+      "checked_at": "2026-12-21T17:47:37.769594+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
     {
+      "id": "baf0df871675b9f8",
+      "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
+      "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T16:48:15+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "f2bc94ca7c64bc4d",
+      "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+      "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+      "source": "CoinDesk",
+      "published_at": "2026-12-21T16:45:59+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
       "id": "552e43ae5e35357a",
       "title": "Here\u2019s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "published_at": "2026-12-21T06:00:00+00:00",
+      "published_at": "2026-12-21T14:08:40+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "0598a30046caccbf",
+      "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+      "url": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+      "source": "CoinDesk",
+      "published_at": "2026-12-21T13:59:30+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "5ee7bbb0aad87e25",
+      "title": "Aptos community approves post-quantum signatures with 100% support",
+      "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T13:51:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "f91980d1188cd3bc",
+      "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+      "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T13:28:07+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "243bf05a519f8f98",
+      "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+      "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T12:53:55+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "406494e5dc5424ac",
+      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+      "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+      "source": "CoinDesk",
+      "published_at": "2026-12-21T12:49:28+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "5066c2fc905b7e8b",
+      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+      "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T12:14:52+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "435577613dd72571",
+      "title": "Coinbase CEO says crypto\u2019s speculative token era is over. Industry leaders largely agree.",
+      "url": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
+      "source": "CoinDesk",
+      "published_at": "2026-12-21T12:02:08+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "fe3784be2083480e",
+      "title": "US Senate confirms four new SEC, CFTC commissioners",
+      "url": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T10:32:11+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "0a843d87e75e118a",
+      "title": "Late Ondo founder\u2019s mother wins key ruling in battle for control: Report",
+      "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T10:22:30+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "d654568be5757afc",
+      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+      "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T10:08:20+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Flows / liquidity"
+    },
+    {
+      "id": "a3bfc1e1a2b8e980",
+      "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+      "source": "CoinDesk",
+      "published_at": "2026-12-21T10:02:30+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "e435716ff97de8e1",
+      "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+      "source": "CoinDesk",
+      "published_at": "2026-12-21T09:18:10+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "5963af34ba36560c",
+      "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+      "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T09:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "9c3bf3ddfc9af531",
+      "title": "OpenAI pulls plug on AI experiment after bots get married, raise a \u2018daughter\u2019",
+      "url": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
+      "source": "CoinDesk",
+      "published_at": "2026-12-21T08:45:08+00:00",
       "symbols": [],
       "topic": "Market context"
     },
@@ -110,35 +268,6 @@
       "published_at": "2026-12-20T19:00:00+00:00",
       "symbols": [
         "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "9f62d1ffe17e0381",
-      "title": "How the fight against financial crime is helping criminals",
-      "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-20T14:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "3258cc31ae9cff12",
-      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-      "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-20T11:53:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "70e9c8d4c4468881",
-      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-      "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-20T09:05:00+00:00",
-      "symbols": [
-        "ETH"
       ],
       "topic": "Market context"
     }
