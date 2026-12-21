@@ -1,27 +1,78 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-21T01:48:00.247057+00:00",
+  "fetched_at": "2026-12-21T07:57:29.210973+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-21T01:48:00.247057+00:00",
-      "recent_count": 2
+      "checked_at": "2026-12-21T07:57:29.210973+00:00",
+      "recent_count": 5
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-21T01:48:00.247057+00:00",
+      "checked_at": "2026-12-21T07:57:29.210973+00:00",
       "recent_count": 7
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-21T01:48:00.247057+00:00",
+      "checked_at": "2026-12-21T07:57:29.210973+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T06:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "12686ebdf1de19ac",
+      "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+      "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+      "source": "CoinDesk",
+      "published_at": "2026-12-21T05:56:45+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "32bc9070af14a19b",
+      "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+      "url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+      "source": "CoinDesk",
+      "published_at": "2026-12-21T05:34:26+00:00",
+      "symbols": [
+        "DOGE"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "be399ecd779f406d",
+      "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+      "source": "CoinDesk",
+      "published_at": "2026-12-21T05:16:41+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "94f1b3ced2eb48e1",
+      "title": "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate",
+      "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T03:52:03+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "e04e931d0a0c6f10",
       "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
@@ -72,15 +123,6 @@
       "topic": "Market context"
     },
     {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-20T12:15:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
       "id": "3258cc31ae9cff12",
       "title": "Microsoft accelerates post-quantum encryption development: Reuters",
       "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -98,15 +140,6 @@
       "symbols": [
         "ETH"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "11007efaf68de76e",
-      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-      "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-20T07:43:00+00:00",
-      "symbols": [],
       "topic": "Market context"
     }
   ],
