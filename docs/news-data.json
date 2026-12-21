@@ -1,27 +1,47 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-20T22:53:52.245549+00:00",
+  "fetched_at": "2026-12-21T01:48:00.247057+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-20T22:53:52.245549+00:00",
-      "recent_count": 1
+      "checked_at": "2026-12-21T01:48:00.247057+00:00",
+      "recent_count": 2
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-20T22:53:52.245549+00:00",
-      "recent_count": 6
+      "checked_at": "2026-12-21T01:48:00.247057+00:00",
+      "recent_count": 7
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-20T22:53:52.245549+00:00",
+      "checked_at": "2026-12-21T01:48:00.247057+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "e04e931d0a0c6f10",
+      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T01:32:03+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "301a342073658448",
+      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+      "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+      "source": "CoinDesk",
+      "published_at": "2026-12-21T00:22:02+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "a1603e6fed6be8b3",
       "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
