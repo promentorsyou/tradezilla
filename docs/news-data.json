@@ -1,27 +1,157 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-22T04:38:27.694584+00:00",
+  "fetched_at": "2026-12-22T12:07:15.094284+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-22T04:38:27.694584+00:00",
+      "checked_at": "2026-12-22T12:07:15.094284+00:00",
       "recent_count": 12
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-22T04:38:27.694584+00:00",
-      "recent_count": 20
+      "checked_at": "2026-12-22T12:07:15.094284+00:00",
+      "recent_count": 21
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-22T04:38:27.694584+00:00",
+      "checked_at": "2026-12-22T12:07:15.094284+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "335fb7cc6affdf80",
+      "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+      "url": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+      "source": "CoinDesk",
+      "published_at": "2026-12-22T11:55:12+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "1536bb08a0423607",
+      "title": "South Korea\u2019s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-22T11:40:44+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "9ed46f6fc1a1edd4",
+      "title": "Eclipse announces wind-down 2 years after mainnet launch",
+      "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-22T10:53:12+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "fa65c3a8c9abf040",
+      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+      "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-22T10:14:15+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "1e2a81a80bc3e21b",
+      "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+      "url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+      "source": "CoinDesk",
+      "published_at": "2026-12-22T09:32:09+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "1074f934efb6d43d",
+      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+      "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-22T09:27:56+00:00",
+      "symbols": [
+        "BTC",
+        "ETH"
+      ],
+      "topic": "Flows / liquidity"
+    },
+    {
+      "id": "b55fd3939fb357f5",
+      "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+      "url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+      "source": "CoinDesk",
+      "published_at": "2026-12-22T08:10:47+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "c6ecc76d9389b150",
+      "title": "Ondo founder\u2019s mother plans to hire new CEO after court victory",
+      "url": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-22T07:55:40+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "fc178e590c9efb7e",
+      "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+      "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+      "source": "CoinDesk",
+      "published_at": "2026-12-22T07:55:26+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "a3e5445ed79da080",
+      "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
+      "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
+      "source": "CoinDesk",
+      "published_at": "2026-12-22T06:27:57+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-22T06:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "3c988b331dadd549",
+      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+      "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+      "source": "CoinDesk",
+      "published_at": "2026-12-22T05:28:05+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "6df4f01f60bbcb62",
+      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+      "source": "CoinDesk",
+      "published_at": "2026-12-22T05:21:53+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "d25aea8cc7dbb7e9",
       "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
@@ -57,15 +187,6 @@
       "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-21T23:08:15+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-21T22:20:25+00:00",
       "symbols": [],
       "topic": "Market context"
     },
@@ -225,115 +346,6 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-21T12:14:52+00:00",
       "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "435577613dd72571",
-      "title": "Coinbase CEO says crypto\u2019s speculative token era is over. Industry leaders largely agree.",
-      "url": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
-      "source": "CoinDesk",
-      "published_at": "2026-12-21T12:02:08+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "fe3784be2083480e",
-      "title": "US Senate confirms four new SEC, CFTC commissioners",
-      "url": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-21T10:32:11+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "0a843d87e75e118a",
-      "title": "Late Ondo founder\u2019s mother wins key ruling in battle for control: Report",
-      "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-21T10:22:30+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "d654568be5757afc",
-      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-      "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-21T10:08:20+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "a3bfc1e1a2b8e980",
-      "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
-      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
-      "source": "CoinDesk",
-      "published_at": "2026-12-21T10:02:30+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "e435716ff97de8e1",
-      "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
-      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
-      "source": "CoinDesk",
-      "published_at": "2026-12-21T09:18:10+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "5963af34ba36560c",
-      "title": "Bitget secures MiCA license in Austria, eyes European expansion",
-      "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-21T09:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "9c3bf3ddfc9af531",
-      "title": "OpenAI pulls plug on AI experiment after bots get married, raise a \u2018daughter\u2019",
-      "url": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
-      "source": "CoinDesk",
-      "published_at": "2026-12-21T08:45:08+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "12686ebdf1de19ac",
-      "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
-      "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
-      "source": "CoinDesk",
-      "published_at": "2026-12-21T05:56:45+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "32bc9070af14a19b",
-      "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
-      "url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
-      "source": "CoinDesk",
-      "published_at": "2026-12-21T05:34:26+00:00",
-      "symbols": [
-        "DOGE"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "be399ecd779f406d",
-      "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
-      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
-      "source": "CoinDesk",
-      "published_at": "2026-12-21T05:16:41+00:00",
-      "symbols": [
-        "BTC"
-      ],
       "topic": "Market context"
     }
   ],
