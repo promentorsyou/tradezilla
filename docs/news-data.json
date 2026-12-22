@@ -1,27 +1,141 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-22T12:07:15.094284+00:00",
+  "fetched_at": "2026-12-22T19:15:22.309480+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-22T12:07:15.094284+00:00",
-      "recent_count": 12
+      "checked_at": "2026-12-22T19:15:22.309480+00:00",
+      "recent_count": 14
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-22T12:07:15.094284+00:00",
-      "recent_count": 21
+      "checked_at": "2026-12-22T19:15:22.309480+00:00",
+      "recent_count": 20
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-22T12:07:15.094284+00:00",
+      "checked_at": "2026-12-22T19:15:22.309480+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "230699f3a0edd2c7",
+      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-22T17:15:35+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "a3108c2186fb8bbc",
+      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+      "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+      "source": "CoinDesk",
+      "published_at": "2026-12-22T16:39:20+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "2e82860622263787",
+      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+      "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+      "source": "CoinDesk",
+      "published_at": "2026-12-22T16:28:39+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "2e6515f6049d3896",
+      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+      "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-22T14:04:58+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "4cb3f7c66a870554",
+      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+      "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+      "source": "CoinDesk",
+      "published_at": "2026-12-22T13:42:49+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-22T13:37:09+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "1e3ac97e48e7ee04",
+      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+      "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-22T13:32:19+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "73826691de4badf8",
+      "title": "Bitcoin\u2019s quantum dilemma could split the network in two, Shaulov says",
+      "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-22T13:00:00+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "75eb7f25e9c04be2",
+      "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+      "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+      "source": "CoinDesk",
+      "published_at": "2026-12-22T12:58:36+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "e688861b158e53fa",
+      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+      "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+      "source": "CoinDesk",
+      "published_at": "2026-12-22T12:23:21+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "586fa7b354004753",
+      "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+      "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-22T12:21:50+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "8a97e8cf86de8f86",
+      "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+      "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-22T12:01:57+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "335fb7cc6affdf80",
       "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
@@ -118,15 +232,6 @@
       "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
       "source": "CoinDesk",
       "published_at": "2026-12-22T06:27:57+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-22T06:00:00+00:00",
       "symbols": [],
       "topic": "Market context"
     },
@@ -244,108 +349,6 @@
       "symbols": [
         "SOL"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "51a1565857b490b5",
-      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-      "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-21T18:26:41+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "fc17c4cfaa59400a",
-      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-      "url": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-21T17:42:56+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "baf0df871675b9f8",
-      "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-      "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-21T16:48:15+00:00",
-      "symbols": [],
-      "topic": "Security / operations"
-    },
-    {
-      "id": "f2bc94ca7c64bc4d",
-      "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-      "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
-      "source": "CoinDesk",
-      "published_at": "2026-12-21T16:45:59+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "0598a30046caccbf",
-      "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-      "url": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
-      "source": "CoinDesk",
-      "published_at": "2026-12-21T13:59:30+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "5ee7bbb0aad87e25",
-      "title": "Aptos community approves post-quantum signatures with 100% support",
-      "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-21T13:51:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "f91980d1188cd3bc",
-      "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-      "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-21T13:28:07+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "243bf05a519f8f98",
-      "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-      "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-21T12:53:55+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "406494e5dc5424ac",
-      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
-      "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
-      "source": "CoinDesk",
-      "published_at": "2026-12-21T12:49:28+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "5066c2fc905b7e8b",
-      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-      "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-21T12:14:52+00:00",
-      "symbols": [],
       "topic": "Market context"
     }
   ],
