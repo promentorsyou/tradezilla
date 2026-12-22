@@ -1,27 +1,56 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-21T23:50:25.220029+00:00",
+  "fetched_at": "2026-12-22T04:38:27.694584+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-21T23:50:25.220029+00:00",
-      "recent_count": 13
+      "checked_at": "2026-12-22T04:38:27.694584+00:00",
+      "recent_count": 12
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-21T23:50:25.220029+00:00",
-      "recent_count": 19
+      "checked_at": "2026-12-22T04:38:27.694584+00:00",
+      "recent_count": 20
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-21T23:50:25.220029+00:00",
+      "checked_at": "2026-12-22T04:38:27.694584+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "d25aea8cc7dbb7e9",
+      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-22T03:36:21+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "9cd27ab3e06d59d6",
+      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+      "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-22T00:25:54+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "e3bb560597a38c84",
+      "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+      "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-21T23:56:36+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "01bdbaac8c4fbac6",
       "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
@@ -302,37 +331,6 @@
       "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
       "source": "CoinDesk",
       "published_at": "2026-12-21T05:16:41+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "94f1b3ced2eb48e1",
-      "title": "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate",
-      "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-21T03:52:03+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "e04e931d0a0c6f10",
-      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-      "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-21T01:32:03+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "301a342073658448",
-      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
-      "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
-      "source": "CoinDesk",
-      "published_at": "2026-12-21T00:22:02+00:00",
       "symbols": [
         "BTC"
       ],
