@@ -1,27 +1,121 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-23T04:33:56.088106+00:00",
+  "fetched_at": "2026-12-23T11:48:06.255420+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-23T04:33:56.088106+00:00",
-      "recent_count": 13
+      "checked_at": "2026-12-23T11:48:06.255420+00:00",
+      "recent_count": 11
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-23T04:33:56.088106+00:00",
-      "recent_count": 19
+      "checked_at": "2026-12-23T11:48:06.255420+00:00",
+      "recent_count": 18
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-23T04:33:56.088106+00:00",
+      "checked_at": "2026-12-23T11:48:06.255420+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "f224fd7986191976",
+      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+      "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+      "source": "CoinDesk",
+      "published_at": "2026-12-23T11:05:30+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "196579f4b930e607",
+      "title": "How to survive a merry little crypto interrogation this Christmas",
+      "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "5cefa024af9abab2",
+      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+      "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-23T10:44:56+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "8d7e0f9bc297f1da",
+      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+      "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-23T09:38:14+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "3eba7f614f530622",
+      "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+      "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-23T09:00:17+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "a1cbfc42d8b88966",
+      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+      "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+      "source": "CoinDesk",
+      "published_at": "2026-12-23T06:43:02+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "cb950ede6a63827d",
+      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+      "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+      "source": "CoinDesk",
+      "published_at": "2026-12-23T06:02:31+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-23T05:57:22+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "b7a056691fb3fd69",
+      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+      "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+      "source": "CoinDesk",
+      "published_at": "2026-12-23T05:21:39+00:00",
+      "symbols": [
+        "BTC",
+        "ZEC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "91979a85bf69ec81",
       "title": "Governments take services offline as AI hackers threaten Christmas",
@@ -42,19 +136,10 @@
     },
     {
       "id": "8745b19612a4c38f",
-      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
       "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-22T23:02:28+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-22T22:41:22+00:00",
       "symbols": [],
       "topic": "Market context"
     },
@@ -217,118 +302,6 @@
       "source": "CoinDesk",
       "published_at": "2026-12-22T11:55:12+00:00",
       "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "1536bb08a0423607",
-      "title": "South Korea\u2019s top Bitcoin treasury firm plans to sell all its Bitcoin",
-      "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-22T11:40:44+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "9ed46f6fc1a1edd4",
-      "title": "Eclipse announces wind-down 2 years after mainnet launch",
-      "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-22T10:53:12+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "fa65c3a8c9abf040",
-      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-      "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-22T10:14:15+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "1e2a81a80bc3e21b",
-      "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
-      "url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
-      "source": "CoinDesk",
-      "published_at": "2026-12-22T09:32:09+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "1074f934efb6d43d",
-      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-      "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-22T09:27:56+00:00",
-      "symbols": [
-        "BTC",
-        "ETH"
-      ],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "b55fd3939fb357f5",
-      "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
-      "url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
-      "source": "CoinDesk",
-      "published_at": "2026-12-22T08:10:47+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "c6ecc76d9389b150",
-      "title": "Ondo founder\u2019s mother plans to hire new CEO after court victory",
-      "url": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-22T07:55:40+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "fc178e590c9efb7e",
-      "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
-      "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
-      "source": "CoinDesk",
-      "published_at": "2026-12-22T07:55:26+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "a3e5445ed79da080",
-      "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
-      "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
-      "source": "CoinDesk",
-      "published_at": "2026-12-22T06:27:57+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "3c988b331dadd549",
-      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-      "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
-      "source": "CoinDesk",
-      "published_at": "2026-12-22T05:28:05+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "6df4f01f60bbcb62",
-      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
-      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
-      "source": "CoinDesk",
-      "published_at": "2026-12-22T05:21:53+00:00",
-      "symbols": [
-        "BTC"
-      ],
       "topic": "Market context"
     }
   ],
