@@ -1,27 +1,45 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-23T18:15:41.320354+00:00",
+  "fetched_at": "2026-12-23T23:14:13.772392+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-23T18:15:41.320354+00:00",
-      "recent_count": 7
+      "checked_at": "2026-12-23T23:14:13.772392+00:00",
+      "recent_count": 6
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-23T18:15:41.320354+00:00",
-      "recent_count": 18
+      "checked_at": "2026-12-23T23:14:13.772392+00:00",
+      "recent_count": 14
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-23T18:15:41.320354+00:00",
+      "checked_at": "2026-12-23T23:14:13.772392+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-23T21:19:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "94373d119846e8d7",
+      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+      "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-23T19:00:13+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "ec71a9bee4c7fa76",
       "title": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits",
@@ -53,7 +71,7 @@
     },
     {
       "id": "d83eb72d54628336",
-      "title": "Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes",
+      "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
       "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
       "source": "CoinDesk",
       "published_at": "2026-12-23T12:56:21+00:00",
@@ -176,15 +194,6 @@
       "topic": "Market context"
     },
     {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-23T05:57:22+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
       "id": "b7a056691fb3fd69",
       "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
       "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
@@ -211,62 +220,6 @@
       "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-23T00:55:18+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "8745b19612a4c38f",
-      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
-      "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-22T23:02:28+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "b88b3f063d4a4f77",
-      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-      "source": "CoinDesk",
-      "published_at": "2026-12-22T22:04:29+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "9861acc5b1e6c443",
-      "title": "Gemini expands prediction market business as crypto trading slows",
-      "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-22T20:29:20+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "ae8eb3c8f3388d1d",
-      "title": "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report",
-      "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-22T19:45:13+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "63937d0821f45d7f",
-      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-      "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-22T19:22:24+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "98b20481e2ee9bcf",
-      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-      "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-22T19:09:44+00:00",
       "symbols": [],
       "topic": "Market context"
     }
