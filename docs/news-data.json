@@ -1,27 +1,45 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-24T17:28:12.195036+00:00",
+  "fetched_at": "2026-12-24T22:08:58.012894+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-24T17:28:12.195036+00:00",
+      "checked_at": "2026-12-24T22:08:58.012894+00:00",
       "recent_count": 5
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-24T17:28:12.195036+00:00",
-      "recent_count": 12
+      "checked_at": "2026-12-24T22:08:58.012894+00:00",
+      "recent_count": 11
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-24T17:28:12.195036+00:00",
+      "checked_at": "2026-12-24T22:08:58.012894+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "4649183fd9f8e40c",
+      "title": "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan",
+      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-24T18:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "219347d90e6f7a5d",
+      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-24T17:31:54+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
     {
       "id": "15c12fd20c3bd708",
       "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
@@ -44,7 +62,7 @@
     },
     {
       "id": "409ce89a0d13a863",
-      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
       "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
       "source": "CoinDesk",
       "published_at": "2026-12-24T13:17:43+00:00",
@@ -159,35 +177,6 @@
       "published_at": "2026-12-24T00:20:48+00:00",
       "symbols": [],
       "topic": "Market context"
-    },
-    {
-      "id": "94373d119846e8d7",
-      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-      "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-23T19:00:13+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "ec71a9bee4c7fa76",
-      "title": "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits",
-      "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-23T18:08:28+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "7078f1d72fdb01dd",
-      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-      "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-23T17:40:18+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Policy / macro"
     }
   ],
   "events": [
