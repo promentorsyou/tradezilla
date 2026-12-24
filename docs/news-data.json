@@ -1,27 +1,54 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-23T23:14:13.772392+00:00",
+  "fetched_at": "2026-12-24T03:26:04.873780+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-23T23:14:13.772392+00:00",
+      "checked_at": "2026-12-24T03:26:04.873780+00:00",
       "recent_count": 6
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-23T23:14:13.772392+00:00",
-      "recent_count": 14
+      "checked_at": "2026-12-24T03:26:04.873780+00:00",
+      "recent_count": 16
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-23T23:14:13.772392+00:00",
+      "checked_at": "2026-12-24T03:26:04.873780+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "5d3f4deda7655b0a",
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-24T02:53:07+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "c16c8d165c719cce",
+      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-24T01:28:26+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "549903197646e71b",
+      "title": "5 unsettling ways AI could change privacy forever",
+      "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-24T00:20:48+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "552e43ae5e35357a",
       "title": "Here\u2019s what happened in crypto today",
@@ -211,15 +238,6 @@
       "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-23T04:07:23+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "641db674999156ba",
-      "title": "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019",
-      "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-23T00:55:18+00:00",
       "symbols": [],
       "topic": "Market context"
     }
