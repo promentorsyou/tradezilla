@@ -1,27 +1,76 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-24T10:49:29.977098+00:00",
+  "fetched_at": "2026-12-24T17:28:12.195036+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-24T10:49:29.977098+00:00",
-      "recent_count": 7
+      "checked_at": "2026-12-24T17:28:12.195036+00:00",
+      "recent_count": 5
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-24T10:49:29.977098+00:00",
-      "recent_count": 14
+      "checked_at": "2026-12-24T17:28:12.195036+00:00",
+      "recent_count": 12
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-24T10:49:29.977098+00:00",
+      "checked_at": "2026-12-24T17:28:12.195036+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "15c12fd20c3bd708",
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-24T16:26:00+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-24T13:25:01+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "409ce89a0d13a863",
+      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+      "source": "CoinDesk",
+      "published_at": "2026-12-24T13:17:43+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "b2d10dde78b764bf",
+      "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading",
+      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-24T12:24:16+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "bbbfb749978b8a66",
+      "title": "US Treasury finalizes rules for state oversight of stablecoins",
+      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-24T10:56:22+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "e234d41844ec9e98",
       "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
@@ -50,15 +99,6 @@
       "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
       "source": "CoinDesk",
       "published_at": "2026-12-24T06:12:18+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-24T06:00:00+00:00",
       "symbols": [],
       "topic": "Market context"
     },
@@ -148,86 +188,6 @@
         "BTC"
       ],
       "topic": "Policy / macro"
-    },
-    {
-      "id": "acc0934a907c08a0",
-      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-      "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-23T17:14:51+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "d83eb72d54628336",
-      "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
-      "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-      "source": "CoinDesk",
-      "published_at": "2026-12-23T12:56:21+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "c7ea093b657a85f7",
-      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
-      "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-23T12:54:54+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "5d2bde95daa1e69e",
-      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-      "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-23T12:30:44+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "b8cf19615ad9f1d1",
-      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
-      "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
-      "source": "CoinDesk",
-      "published_at": "2026-12-23T12:09:01+00:00",
-      "symbols": [
-        "XRP"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "9d2f773d77ea7f75",
-      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-      "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-23T11:46:08+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "f224fd7986191976",
-      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
-      "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
-      "source": "CoinDesk",
-      "published_at": "2026-12-23T11:05:30+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "196579f4b930e607",
-      "title": "How to survive a merry little crypto interrogation this Christmas",
-      "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-23T11:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
     }
   ],
   "events": [
