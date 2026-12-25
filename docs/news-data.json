@@ -1,27 +1,69 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-25T02:34:12.532946+00:00",
+  "fetched_at": "2026-12-25T09:28:49.938793+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-25T02:34:12.532946+00:00",
-      "recent_count": 5
+      "checked_at": "2026-12-25T09:28:49.938793+00:00",
+      "recent_count": 3
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-25T02:34:12.532946+00:00",
-      "recent_count": 10
+      "checked_at": "2026-12-25T09:28:49.938793+00:00",
+      "recent_count": 8
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-25T02:34:12.532946+00:00",
+      "checked_at": "2026-12-25T09:28:49.938793+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "04c178ae50cfadfa",
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-25T08:44:07+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Flows / liquidity"
+    },
+    {
+      "id": "38ed12f7d189e1e1",
+      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
+      "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+      "source": "CoinDesk",
+      "published_at": "2026-12-25T06:45:19+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "a056ab97d7438dfb",
+      "title": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
+      "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+      "source": "CoinDesk",
+      "published_at": "2026-12-25T06:12:21+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-25T06:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "905a3b843f9aefbc",
       "title": "6 of the biggest crypto security questions this year",
@@ -61,15 +103,6 @@
       "topic": "Market context"
     },
     {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-24T13:25:01+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
       "id": "409ce89a0d13a863",
       "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
       "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
@@ -95,77 +128,6 @@
       "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-24T10:56:22+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "e234d41844ec9e98",
-      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-24T09:08:08+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "0d7b59e2fd21de2d",
-      "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-      "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
-      "source": "CoinDesk",
-      "published_at": "2026-12-24T07:41:12+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "3b89fe554a9cfe5f",
-      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
-      "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
-      "source": "CoinDesk",
-      "published_at": "2026-12-24T06:12:18+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "c5d25b3afadc3a34",
-      "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
-      "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
-      "source": "CoinDesk",
-      "published_at": "2026-12-24T05:59:43+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "250580ac04ed202f",
-      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-      "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
-      "source": "CoinDesk",
-      "published_at": "2026-12-24T05:28:15+00:00",
-      "symbols": [
-        "SOL"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "c08f317c895dd4e6",
-      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-      "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-24T04:27:05+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "5d3f4deda7655b0a",
-      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-      "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-24T02:53:07+00:00",
       "symbols": [],
       "topic": "Market context"
     }
