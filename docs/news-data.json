@@ -1,27 +1,49 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-25T16:47:59.718342+00:00",
+  "fetched_at": "2026-12-25T21:41:23.788192+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-25T16:47:59.718342+00:00",
-      "recent_count": 8
+      "checked_at": "2026-12-25T21:41:23.788192+00:00",
+      "recent_count": 9
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-25T16:47:59.718342+00:00",
-      "recent_count": 8
+      "checked_at": "2026-12-25T21:41:23.788192+00:00",
+      "recent_count": 7
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-25T16:47:59.718342+00:00",
+      "checked_at": "2026-12-25T21:41:23.788192+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "709b31141c871dcd",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-25T18:00:00+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "33db26e2fa97dc31",
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees\u2019 $1 billion private AI company",
+      "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "source": "CoinDesk",
+      "published_at": "2026-12-25T17:00:00+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "4aa1a2ac26e1257b",
       "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
@@ -163,24 +185,6 @@
       "published_at": "2026-12-25T01:49:00+00:00",
       "symbols": [],
       "topic": "Market context"
-    },
-    {
-      "id": "4649183fd9f8e40c",
-      "title": "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan",
-      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-24T18:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "219347d90e6f7a5d",
-      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-24T17:31:54+00:00",
-      "symbols": [],
-      "topic": "Security / operations"
     }
   ],
   "events": [
