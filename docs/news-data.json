@@ -1,27 +1,127 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-25T09:28:49.938793+00:00",
+  "fetched_at": "2026-12-25T16:47:59.718342+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-25T09:28:49.938793+00:00",
-      "recent_count": 3
+      "checked_at": "2026-12-25T16:47:59.718342+00:00",
+      "recent_count": 8
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-25T09:28:49.938793+00:00",
+      "checked_at": "2026-12-25T16:47:59.718342+00:00",
       "recent_count": 8
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-25T09:28:49.938793+00:00",
+      "checked_at": "2026-12-25T16:47:59.718342+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "4aa1a2ac26e1257b",
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-25T16:04:58+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "dd265b9549c60e36",
+      "title": "It\u2019s time to update the store-of-value definition in the age of AI and hacking",
+      "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "source": "CoinDesk",
+      "published_at": "2026-12-25T15:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "ed1b2807dea14921",
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "source": "CoinDesk",
+      "published_at": "2026-12-25T14:24:30+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-25T13:33:38+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "eba74a5dee01c7da",
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-25T13:31:41+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "e1da5b242f1700ac",
+      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+      "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+      "source": "CoinDesk",
+      "published_at": "2026-12-25T13:00:00+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "681ae567f699e619",
+      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+      "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+      "source": "CoinDesk",
+      "published_at": "2026-12-25T12:30:00+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "4b31de7b4559def4",
+      "title": "Ripple brings forward XRP\u2019s quantum security upgrade with March 2027 vote target",
+      "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+      "source": "CoinDesk",
+      "published_at": "2026-12-25T11:30:00+00:00",
+      "symbols": [
+        "XRP"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "48dfb405c0efd108",
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-25T09:42:25+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "d85d303dff2bf068",
+      "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+      "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+      "source": "CoinDesk",
+      "published_at": "2026-12-25T09:37:58+00:00",
+      "symbols": [
+        "ADA"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "04c178ae50cfadfa",
       "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
@@ -46,22 +146,13 @@
     },
     {
       "id": "a056ab97d7438dfb",
-      "title": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
+      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
       "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
       "source": "CoinDesk",
       "published_at": "2026-12-25T06:12:21+00:00",
       "symbols": [
         "BTC"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-25T06:00:00+00:00",
-      "symbols": [],
       "topic": "Market context"
     },
     {
@@ -90,46 +181,6 @@
       "published_at": "2026-12-24T17:31:54+00:00",
       "symbols": [],
       "topic": "Security / operations"
-    },
-    {
-      "id": "15c12fd20c3bd708",
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-24T16:26:00+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "409ce89a0d13a863",
-      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
-      "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
-      "source": "CoinDesk",
-      "published_at": "2026-12-24T13:17:43+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "b2d10dde78b764bf",
-      "title": "Russia\u2019s largest bank Sberbank rolls out crypto trading",
-      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-24T12:24:16+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "bbbfb749978b8a66",
-      "title": "US Treasury finalizes rules for state oversight of stablecoins",
-      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-24T10:56:22+00:00",
-      "symbols": [],
-      "topic": "Market context"
     }
   ],
   "events": [
