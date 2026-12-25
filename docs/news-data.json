@@ -1,27 +1,36 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-24T22:08:58.012894+00:00",
+  "fetched_at": "2026-12-25T02:34:12.532946+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-24T22:08:58.012894+00:00",
+      "checked_at": "2026-12-25T02:34:12.532946+00:00",
       "recent_count": 5
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-24T22:08:58.012894+00:00",
-      "recent_count": 11
+      "checked_at": "2026-12-25T02:34:12.532946+00:00",
+      "recent_count": 10
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-24T22:08:58.012894+00:00",
+      "checked_at": "2026-12-25T02:34:12.532946+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "905a3b843f9aefbc",
+      "title": "6 of the biggest crypto security questions this year",
+      "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-25T01:49:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "4649183fd9f8e40c",
       "title": "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan",
@@ -157,24 +166,6 @@
       "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-24T02:53:07+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "c16c8d165c719cce",
-      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-      "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-24T01:28:26+00:00",
-      "symbols": [],
-      "topic": "Security / operations"
-    },
-    {
-      "id": "549903197646e71b",
-      "title": "5 unsettling ways AI could change privacy forever",
-      "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-24T00:20:48+00:00",
       "symbols": [],
       "topic": "Market context"
     }
