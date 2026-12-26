@@ -1,27 +1,47 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-26T07:52:00.919438+00:00",
+  "fetched_at": "2026-12-26T14:35:44.739333+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-26T07:52:00.919438+00:00",
-      "recent_count": 8
+      "checked_at": "2026-12-26T14:35:44.739333+00:00",
+      "recent_count": 4
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-26T07:52:00.919438+00:00",
-      "recent_count": 7
+      "checked_at": "2026-12-26T14:35:44.739333+00:00",
+      "recent_count": 4
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-26T07:52:00.919438+00:00",
+      "checked_at": "2026-12-26T14:35:44.739333+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "9359f8c7195d9620",
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "source": "CoinDesk",
+      "published_at": "2026-12-26T12:30:00+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "db54ef1857067a76",
+      "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
+      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-26T12:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "2edbf53892fff3b2",
       "title": "Japan\u2019s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
@@ -85,97 +105,6 @@
       "published_at": "2026-12-25T15:00:00+00:00",
       "symbols": [],
       "topic": "Market context"
-    },
-    {
-      "id": "ed1b2807dea14921",
-      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
-      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-      "source": "CoinDesk",
-      "published_at": "2026-12-25T14:24:30+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-25T13:33:38+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "eba74a5dee01c7da",
-      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-25T13:31:41+00:00",
-      "symbols": [],
-      "topic": "Security / operations"
-    },
-    {
-      "id": "e1da5b242f1700ac",
-      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
-      "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
-      "source": "CoinDesk",
-      "published_at": "2026-12-25T13:00:00+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "681ae567f699e619",
-      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-      "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
-      "source": "CoinDesk",
-      "published_at": "2026-12-25T12:30:00+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "4b31de7b4559def4",
-      "title": "Ripple brings forward XRP\u2019s quantum security upgrade with March 2027 vote target",
-      "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
-      "source": "CoinDesk",
-      "published_at": "2026-12-25T11:30:00+00:00",
-      "symbols": [
-        "XRP"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "48dfb405c0efd108",
-      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-25T09:42:25+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "d85d303dff2bf068",
-      "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
-      "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
-      "source": "CoinDesk",
-      "published_at": "2026-12-25T09:37:58+00:00",
-      "symbols": [
-        "ADA"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "04c178ae50cfadfa",
-      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-25T08:44:07+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Flows / liquidity"
     }
   ],
   "events": [
