@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-26T19:05:28.487024+00:00",
+  "fetched_at": "2026-12-26T22:45:24.504307+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-26T19:05:28.487024+00:00",
+      "checked_at": "2026-12-26T22:45:24.504307+00:00",
       "recent_count": 3
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-26T19:05:28.487024+00:00",
-      "recent_count": 3
+      "checked_at": "2026-12-26T22:45:24.504307+00:00",
+      "recent_count": 2
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-26T19:05:28.487024+00:00",
+      "checked_at": "2026-12-26T22:45:24.504307+00:00",
       "recent_count": 0
     }
   ],
@@ -72,17 +72,6 @@
         "BTC"
       ],
       "topic": "Market context"
-    },
-    {
-      "id": "d08ddaf0df5cfa13",
-      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-25T21:50:46+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Security / operations"
     }
   ],
   "events": [
