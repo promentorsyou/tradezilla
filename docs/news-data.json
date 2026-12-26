@@ -1,27 +1,38 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-26T01:48:59.103484+00:00",
+  "fetched_at": "2026-12-26T07:52:00.919438+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-26T01:48:59.103484+00:00",
-      "recent_count": 9
+      "checked_at": "2026-12-26T07:52:00.919438+00:00",
+      "recent_count": 8
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-26T01:48:59.103484+00:00",
-      "recent_count": 8
+      "checked_at": "2026-12-26T07:52:00.919438+00:00",
+      "recent_count": 7
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-26T01:48:59.103484+00:00",
+      "checked_at": "2026-12-26T07:52:00.919438+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "2edbf53892fff3b2",
+      "title": "Japan\u2019s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "source": "CoinDesk",
+      "published_at": "2026-12-26T02:00:00+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "d08ddaf0df5cfa13",
       "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
@@ -165,37 +176,6 @@
         "BTC"
       ],
       "topic": "Flows / liquidity"
-    },
-    {
-      "id": "38ed12f7d189e1e1",
-      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-      "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-      "source": "CoinDesk",
-      "published_at": "2026-12-25T06:45:19+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "a056ab97d7438dfb",
-      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
-      "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-      "source": "CoinDesk",
-      "published_at": "2026-12-25T06:12:21+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "905a3b843f9aefbc",
-      "title": "6 of the biggest crypto security questions this year",
-      "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-25T01:49:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
     }
   ],
   "events": [
