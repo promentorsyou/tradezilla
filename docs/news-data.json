@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-27T01:59:00.771296+00:00",
+  "fetched_at": "2026-12-27T08:38:07.938977+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-27T01:59:00.771296+00:00",
-      "recent_count": 3
+      "checked_at": "2026-12-27T08:38:07.938977+00:00",
+      "recent_count": 2
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-27T01:59:00.771296+00:00",
+      "checked_at": "2026-12-27T08:38:07.938977+00:00",
       "recent_count": 2
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-27T01:59:00.771296+00:00",
+      "checked_at": "2026-12-27T08:38:07.938977+00:00",
       "recent_count": 0
     }
   ],
@@ -60,17 +60,6 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-26T12:00:00+00:00",
       "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "2edbf53892fff3b2",
-      "title": "Japan\u2019s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-      "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
-      "source": "CoinDesk",
-      "published_at": "2026-12-26T02:00:00+00:00",
-      "symbols": [
-        "BTC"
-      ],
       "topic": "Market context"
     }
   ],
