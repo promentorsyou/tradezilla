@@ -1,27 +1,45 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-27T15:39:04.687243+00:00",
+  "fetched_at": "2026-12-27T20:02:02.984857+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-27T15:39:04.687243+00:00",
+      "checked_at": "2026-12-27T20:02:02.984857+00:00",
       "recent_count": 1
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-27T15:39:04.687243+00:00",
+      "checked_at": "2026-12-27T20:02:02.984857+00:00",
       "recent_count": 3
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-27T15:39:04.687243+00:00",
+      "checked_at": "2026-12-27T20:02:02.984857+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "a240c953bd6916d6",
+      "title": "How to talk to journalists: State of Crypto",
+      "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+      "source": "CoinDesk",
+      "published_at": "2026-12-27T19:30:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "a53815b6a6dbfae2",
+      "title": "The $10B question: Where is crypto safe after 2026?",
+      "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-27T18:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "545fb9e68f061a7c",
       "title": "The West is building walls. Build your plan B first",
@@ -37,26 +55,6 @@
       "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-27T12:00:00+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "e3422f223132efad",
-      "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
-      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-26T18:00:00+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "3fabaaaac2a45a55",
-      "title": "Bitcoin\u2019s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-      "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-      "source": "CoinDesk",
-      "published_at": "2026-12-26T17:30:00+00:00",
       "symbols": [
         "BTC"
       ],
