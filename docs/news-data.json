@@ -1,27 +1,47 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-27T08:38:07.938977+00:00",
+  "fetched_at": "2026-12-27T15:39:04.687243+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-27T08:38:07.938977+00:00",
-      "recent_count": 2
+      "checked_at": "2026-12-27T15:39:04.687243+00:00",
+      "recent_count": 1
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-27T08:38:07.938977+00:00",
-      "recent_count": 2
+      "checked_at": "2026-12-27T15:39:04.687243+00:00",
+      "recent_count": 3
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-27T08:38:07.938977+00:00",
+      "checked_at": "2026-12-27T15:39:04.687243+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "545fb9e68f061a7c",
+      "title": "The West is building walls. Build your plan B first",
+      "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-27T14:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "3a140430400acf29",
+      "title": "Bitcoin\u2019s government adoption came with a hefty price tag in 2026",
+      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-27T12:00:00+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "e3422f223132efad",
       "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
@@ -40,26 +60,6 @@
       "symbols": [
         "BTC"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "9359f8c7195d9620",
-      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-      "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
-      "source": "CoinDesk",
-      "published_at": "2026-12-26T12:30:00+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "db54ef1857067a76",
-      "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
-      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-26T12:00:00+00:00",
-      "symbols": [],
       "topic": "Market context"
     }
   ],
