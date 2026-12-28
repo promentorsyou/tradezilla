@@ -1,27 +1,38 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-27T23:43:27.487859+00:00",
+  "fetched_at": "2026-12-28T03:24:28.093496+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-27T23:43:27.487859+00:00",
+      "checked_at": "2026-12-28T03:24:28.093496+00:00",
       "recent_count": 1
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-27T23:43:27.487859+00:00",
-      "recent_count": 3
+      "checked_at": "2026-12-28T03:24:28.093496+00:00",
+      "recent_count": 4
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-27T23:43:27.487859+00:00",
+      "checked_at": "2026-12-28T03:24:28.093496+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "0d48a64aeaae23b7",
+      "title": "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest",
+      "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T01:41:23+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Security / operations"
+    },
     {
       "id": "a240c953bd6916d6",
       "title": "How to talk to journalists: State of Crypto",
