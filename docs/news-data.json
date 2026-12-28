@@ -1,27 +1,187 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-28T03:24:28.093496+00:00",
+  "fetched_at": "2026-12-28T12:07:35.117416+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-28T03:24:28.093496+00:00",
-      "recent_count": 1
+      "checked_at": "2026-12-28T12:07:35.117416+00:00",
+      "recent_count": 8
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-28T03:24:28.093496+00:00",
-      "recent_count": 4
+      "checked_at": "2026-12-28T12:07:35.117416+00:00",
+      "recent_count": 12
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-28T03:24:28.093496+00:00",
+      "checked_at": "2026-12-28T12:07:35.117416+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "881c56c24781215c",
+      "title": "Can crypto self-custody survive the next decade?",
+      "url": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "9b2e843888eecac9",
+      "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
+      "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T11:56:31+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "8469d2c71dd00f74",
+      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+      "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T11:39:47+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "31a0789164058b90",
+      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+      "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T10:36:35+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "77ffdf86bfe00b19",
+      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+      "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
+      "source": "CoinDesk",
+      "published_at": "2026-12-28T10:20:49+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "e7e0f9584894df7a",
+      "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+      "url": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T10:02:14+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "2bb23fc0b6349d6b",
+      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+      "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+      "source": "CoinDesk",
+      "published_at": "2026-12-28T08:35:30+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "eaf129a51a5a3e6a",
+      "title": "China warns of crypto mining malware targeting AI developers",
+      "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T08:33:45+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "7fc5f565544efc58",
+      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
+      "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+      "source": "CoinDesk",
+      "published_at": "2026-12-28T07:54:30+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "9180f81948b99d8a",
+      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
+      "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
+      "source": "CoinDesk",
+      "published_at": "2026-12-28T07:07:51+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T06:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "751e13feadab13bb",
+      "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+      "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+      "source": "CoinDesk",
+      "published_at": "2026-12-28T05:31:28+00:00",
+      "symbols": [
+        "XRP"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "84a6696dfb14c4bb",
+      "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+      "source": "CoinDesk",
+      "published_at": "2026-12-28T05:08:50+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "a3f6f584a3db16d8",
+      "title": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high",
+      "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T04:50:19+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "053272d475e202be",
+      "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+      "source": "CoinDesk",
+      "published_at": "2026-12-28T04:04:25+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "e3381c76eb2c227c",
+      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+      "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T03:28:24+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "0d48a64aeaae23b7",
       "title": "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest",
@@ -58,17 +218,6 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-27T14:00:00+00:00",
       "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "3a140430400acf29",
-      "title": "Bitcoin\u2019s government adoption came with a hefty price tag in 2026",
-      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-27T12:00:00+00:00",
-      "symbols": [
-        "BTC"
-      ],
       "topic": "Market context"
     }
   ],
