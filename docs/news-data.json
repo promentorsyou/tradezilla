@@ -1,27 +1,136 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-28T12:07:35.117416+00:00",
+  "fetched_at": "2026-12-28T22:23:12.419700+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-28T12:07:35.117416+00:00",
+      "checked_at": "2026-12-28T22:23:12.419700+00:00",
       "recent_count": 8
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-28T12:07:35.117416+00:00",
-      "recent_count": 12
+      "checked_at": "2026-12-28T22:23:12.419700+00:00",
+      "recent_count": 19
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-28T12:07:35.117416+00:00",
+      "checked_at": "2026-12-28T22:23:12.419700+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T21:59:07+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "c5b7b417ee198d3d",
+      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+      "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T21:14:45+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "aad5197348daf356",
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T20:56:12+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "62286eba10f2d667",
+      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+      "source": "CoinDesk",
+      "published_at": "2026-12-28T20:34:24+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "fcb1aa288c38df5a",
+      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T19:40:06+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "9d776b758aace3a1",
+      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T19:17:10+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "0b5076c66d49c80a",
+      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T16:43:29+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "e1487bcc9298c34a",
+      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+      "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T14:17:03+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "eb136a7e946539d8",
+      "title": "Vietnam grants first crypto exchange license to SCEX",
+      "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T13:48:41+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "9ce4d014f4a95ec3",
+      "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+      "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T13:02:24+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "2005a4cdcd8e07b5",
+      "title": "eCash warns Cashtab breach may have exposed users\u2019 seed phrases",
+      "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-28T12:16:09+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
     {
       "id": "881c56c24781215c",
       "title": "Can crypto self-custody survive the next decade?",
@@ -121,15 +230,6 @@
       "topic": "Market context"
     },
     {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-28T06:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
       "id": "751e13feadab13bb",
       "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
       "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
@@ -192,33 +292,6 @@
         "BTC"
       ],
       "topic": "Security / operations"
-    },
-    {
-      "id": "a240c953bd6916d6",
-      "title": "How to talk to journalists: State of Crypto",
-      "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
-      "source": "CoinDesk",
-      "published_at": "2026-12-27T19:30:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "a53815b6a6dbfae2",
-      "title": "The $10B question: Where is crypto safe after 2026?",
-      "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-27T18:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "545fb9e68f061a7c",
-      "title": "The West is building walls. Build your plan B first",
-      "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-27T14:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
     }
   ],
   "events": [
