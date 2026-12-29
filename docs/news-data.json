@@ -1,27 +1,38 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-28T22:23:12.419700+00:00",
+  "fetched_at": "2026-12-29T04:19:25.813252+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-28T22:23:12.419700+00:00",
-      "recent_count": 8
+      "checked_at": "2026-12-29T04:19:25.813252+00:00",
+      "recent_count": 7
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-28T22:23:12.419700+00:00",
-      "recent_count": 19
+      "checked_at": "2026-12-29T04:19:25.813252+00:00",
+      "recent_count": 18
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-28T22:23:12.419700+00:00",
+      "checked_at": "2026-12-29T04:19:25.813252+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "3eeca0e78b0d85bc",
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-29T00:20:45+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "552e43ae5e35357a",
       "title": "Here\u2019s what happened in crypto today",
@@ -258,39 +269,6 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-28T04:50:19+00:00",
       "symbols": [],
-      "topic": "Security / operations"
-    },
-    {
-      "id": "053272d475e202be",
-      "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
-      "source": "CoinDesk",
-      "published_at": "2026-12-28T04:04:25+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "e3381c76eb2c227c",
-      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-      "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-28T03:28:24+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "0d48a64aeaae23b7",
-      "title": "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest",
-      "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-28T01:41:23+00:00",
-      "symbols": [
-        "BTC"
-      ],
       "topic": "Security / operations"
     }
   ],
