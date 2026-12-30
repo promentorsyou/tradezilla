@@ -1,27 +1,96 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-29T20:33:45.034729+00:00",
+  "fetched_at": "2026-12-30T01:34:25.403230+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-29T20:33:45.034729+00:00",
-      "recent_count": 9
+      "checked_at": "2026-12-30T01:34:25.403230+00:00",
+      "recent_count": 8
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-29T20:33:45.034729+00:00",
-      "recent_count": 17
+      "checked_at": "2026-12-30T01:34:25.403230+00:00",
+      "recent_count": 20
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-29T20:33:45.034729+00:00",
+      "checked_at": "2026-12-30T01:34:25.403230+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "3eb00b272d940b1d",
+      "title": "21Shares to shutter 9 US crypto ETFs in January",
+      "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-29T23:02:40+00:00",
+      "symbols": [],
+      "topic": "Flows / liquidity"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-29T22:19:46+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "d974e06282f8d1c1",
+      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-29T22:12:43+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "78d353ed44267e47",
+      "title": "Polygon\u2019s $1T stablecoin year follows shift toward payments",
+      "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-29T22:09:54+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "320874055e0c18c7",
+      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-29T21:59:45+00:00",
+      "symbols": [
+        "SOL"
+      ],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "e4b4391959577ef0",
+      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+      "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-29T21:25:13+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "4bcce2527c0faa6f",
+      "title": "Ethereum to pause attester slashing amid AI security concerns",
+      "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-29T20:35:54+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "3cdbe458e2bdbb74",
       "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
@@ -91,15 +160,6 @@
       "symbols": [
         "BTC"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T13:28:28+00:00",
-      "symbols": [],
       "topic": "Market context"
     },
     {
@@ -244,46 +304,6 @@
         "BTC"
       ],
       "topic": "Market context"
-    },
-    {
-      "id": "3eeca0e78b0d85bc",
-      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-      "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T00:20:45+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "c5b7b417ee198d3d",
-      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-      "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-28T21:14:45+00:00",
-      "symbols": [],
-      "topic": "Security / operations"
-    },
-    {
-      "id": "aad5197348daf356",
-      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-28T20:56:12+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Security / operations"
-    },
-    {
-      "id": "62286eba10f2d667",
-      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
-      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
-      "source": "CoinDesk",
-      "published_at": "2026-12-28T20:34:24+00:00",
-      "symbols": [],
-      "topic": "Policy / macro"
     }
   ],
   "events": [
