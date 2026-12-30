@@ -1,27 +1,132 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-30T16:31:08.959228+00:00",
+  "fetched_at": "2026-12-30T22:24:41.450103+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-30T16:31:08.959228+00:00",
-      "recent_count": 12
+      "checked_at": "2026-12-30T22:24:41.450103+00:00",
+      "recent_count": 14
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-30T16:31:08.959228+00:00",
-      "recent_count": 23
+      "checked_at": "2026-12-30T22:24:41.450103+00:00",
+      "recent_count": 21
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-30T16:31:08.959228+00:00",
-      "recent_count": 0
+      "checked_at": "2026-12-30T22:24:41.450103+00:00",
+      "recent_count": 1
     }
   ],
   "articles": [
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T22:19:54+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "8ab94867c3d813bd",
+      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+      "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T22:11:27+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "cc49df90e43fafa3",
+      "title": "Fed officials float larger rate hikes as inflation progress stalls",
+      "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T21:46:13+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "a5988209ca83dbb3",
+      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+      "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+      "source": "CoinDesk",
+      "published_at": "2026-12-30T21:43:03+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "c9fbf2f2f82eb2a6",
+      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+      "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T20:04:25+00:00",
+      "symbols": [
+        "ZEC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "8c2da5bb5190151b",
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+      "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T19:38:27+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "50fb61acb8b10a91",
+      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+      "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+      "source": "CoinDesk",
+      "published_at": "2026-12-30T19:32:04+00:00",
+      "symbols": [],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "a76a7bc4c974fca2",
+      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T19:09:45+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "8fae97a2f64f62a7",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "source": "Federal Reserve",
+      "published_at": "2026-12-30T19:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "2998d239ffa0c8a7",
+      "title": "Bittensor co-founder pledges to repay users after $39M hack",
+      "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T18:25:50+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "4898dfbeb57d043a",
+      "title": "New York says new stablecoin regime meets GENIUS Act standards",
+      "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+      "source": "CoinDesk",
+      "published_at": "2026-12-30T16:47:55+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "9af5ad8433856761",
       "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
@@ -73,15 +178,6 @@
       "symbols": [
         "ZEC"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-30T13:20:30+00:00",
-      "symbols": [],
       "topic": "Market context"
     },
     {
@@ -281,97 +377,6 @@
       "published_at": "2026-12-29T23:02:40+00:00",
       "symbols": [],
       "topic": "Flows / liquidity"
-    },
-    {
-      "id": "d974e06282f8d1c1",
-      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-      "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T22:12:43+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "78d353ed44267e47",
-      "title": "Polygon\u2019s $1T stablecoin year follows shift toward payments",
-      "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T22:09:54+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "320874055e0c18c7",
-      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-      "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T21:59:45+00:00",
-      "symbols": [
-        "SOL"
-      ],
-      "topic": "Security / operations"
-    },
-    {
-      "id": "e4b4391959577ef0",
-      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-      "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T21:25:13+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "4bcce2527c0faa6f",
-      "title": "Ethereum to pause attester slashing amid AI security concerns",
-      "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T20:35:54+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "3cdbe458e2bdbb74",
-      "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
-      "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
-      "source": "CoinDesk",
-      "published_at": "2026-12-29T19:11:41+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "8a9da722673ca833",
-      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-      "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T19:07:10+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "7b654032c1b01c16",
-      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-      "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T17:41:49+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Security / operations"
-    },
-    {
-      "id": "603ea608a049319d",
-      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-      "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T16:52:31+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
     }
   ],
   "events": [
