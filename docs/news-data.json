@@ -1,27 +1,196 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-30T08:36:45.073389+00:00",
+  "fetched_at": "2026-12-30T16:31:08.959228+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-30T08:36:45.073389+00:00",
-      "recent_count": 8
+      "checked_at": "2026-12-30T16:31:08.959228+00:00",
+      "recent_count": 12
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-30T08:36:45.073389+00:00",
-      "recent_count": 22
+      "checked_at": "2026-12-30T16:31:08.959228+00:00",
+      "recent_count": 23
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-30T08:36:45.073389+00:00",
+      "checked_at": "2026-12-30T16:31:08.959228+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "9af5ad8433856761",
+      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+      "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T16:21:32+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "52c1a5e299e933fc",
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T15:59:01+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "80f8922822e11db6",
+      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+      "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+      "source": "CoinDesk",
+      "published_at": "2026-12-30T15:11:40+00:00",
+      "symbols": [
+        "SOL"
+      ],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "ba10dc33670e67e0",
+      "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
+      "source": "CoinDesk",
+      "published_at": "2026-12-30T15:00:53+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "3d0f9fce70c88e61",
+      "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+      "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T13:48:57+00:00",
+      "symbols": [
+        "ZEC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T13:20:30+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "2694ba83d6366e20",
+      "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+      "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T13:07:52+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "6d76a6f4fa6a738d",
+      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+      "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T13:03:00+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "76e2f0e68ad3ec85",
+      "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+      "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+      "source": "CoinDesk",
+      "published_at": "2026-12-30T13:01:01+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "c51a07bc66bd664c",
+      "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
+      "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
+      "source": "CoinDesk",
+      "published_at": "2026-12-30T11:55:26+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "6da0dcb72d12c5d0",
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T11:44:23+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "c76ccf8b762ba002",
+      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+      "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "524dda27aa49f8b4",
+      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+      "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T10:25:56+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "72a44b2dfc41503c",
+      "title": "South Korea blocks Naver\u2019s $11.3 billion takeover of crypto exchange Upbit\u2019s parent",
+      "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
+      "source": "CoinDesk",
+      "published_at": "2026-12-30T10:15:47+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "69d79046e348313d",
+      "title": "Venice\u2019s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
+      "url": "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks",
+      "source": "CoinDesk",
+      "published_at": "2026-12-30T10:14:59+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "dd3c07dcb42362a8",
+      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+      "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T10:01:06+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "d7c8f501900acb0f",
+      "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
+      "url": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
+      "source": "CoinDesk",
+      "published_at": "2026-12-30T09:18:02+00:00",
+      "symbols": [
+        "XRP"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "7ebb61dce469db38",
       "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
@@ -46,15 +215,6 @@
       "url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
       "source": "CoinDesk",
       "published_at": "2026-12-30T06:01:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-30T06:00:00+00:00",
       "symbols": [],
       "topic": "Market context"
     },
@@ -211,117 +371,6 @@
       "symbols": [
         "BTC"
       ],
-      "topic": "Market context"
-    },
-    {
-      "id": "6e947fa7ba03cb10",
-      "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
-      "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
-      "source": "CoinDesk",
-      "published_at": "2026-12-29T15:36:05+00:00",
-      "symbols": [
-        "ZEC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "899b774623dd6ecf",
-      "title": "Stablecoins are changing Wall Street\u2019s thinking on blockchains: Kraken co-CEO",
-      "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T15:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "bc9160a7fa608cd7",
-      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-      "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T13:46:45+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "a71f66c2dcfeebe1",
-      "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
-      "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
-      "source": "CoinDesk",
-      "published_at": "2026-12-29T12:58:52+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "5371b7d93b2a697f",
-      "title": "South Korea\u2019s FTC backs plan to let crypto exchanges hire market makers",
-      "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T12:51:46+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "09e76d5bbce2cf16",
-      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-      "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T12:11:54+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "57e738c74c05aa53",
-      "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
-      "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
-      "source": "CoinDesk",
-      "published_at": "2026-12-29T11:15:28+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "74da0c39345df13c",
-      "title": "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6%",
-      "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T11:00:20+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "c5f74d0ccf1865cc",
-      "title": "Crypto\u2019s biggest market winners and losers of 2026",
-      "url": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T11:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "88f7bc2477a8f99c",
-      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-      "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T10:35:56+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "ffdf4d703deb450f",
-      "title": "Lido plans January governance vote for post-quantum staking transition",
-      "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T09:42:18+00:00",
-      "symbols": [],
       "topic": "Market context"
     }
   ],
