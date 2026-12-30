@@ -1,27 +1,118 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-30T01:34:25.403230+00:00",
+  "fetched_at": "2026-12-30T08:36:45.073389+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-30T01:34:25.403230+00:00",
+      "checked_at": "2026-12-30T08:36:45.073389+00:00",
       "recent_count": 8
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-30T01:34:25.403230+00:00",
-      "recent_count": 20
+      "checked_at": "2026-12-30T08:36:45.073389+00:00",
+      "recent_count": 22
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-30T01:34:25.403230+00:00",
+      "checked_at": "2026-12-30T08:36:45.073389+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "7ebb61dce469db38",
+      "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+      "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T08:09:35+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "007b52e6ea52f5b0",
+      "title": "South Korea blocks Naver Financial\u2019s bid for Upbit operator Dunamu",
+      "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T07:44:17+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "770377c51bb35372",
+      "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+      "url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
+      "source": "CoinDesk",
+      "published_at": "2026-12-30T06:01:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T06:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "372f210085868a8e",
+      "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+      "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
+      "source": "CoinDesk",
+      "published_at": "2026-12-30T05:47:16+00:00",
+      "symbols": [
+        "BTC",
+        "XRP"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "7cfaed4d92fc7e03",
+      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+      "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+      "source": "CoinDesk",
+      "published_at": "2026-12-30T05:04:37+00:00",
+      "symbols": [
+        "ETH",
+        "SOL",
+        "DOGE"
+      ],
+      "topic": "Flows / liquidity"
+    },
+    {
+      "id": "9d6a147e21589e7b",
+      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+      "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+      "source": "CoinDesk",
+      "published_at": "2026-12-30T04:50:01+00:00",
+      "symbols": [
+        "BTC",
+        "ZEC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "f93d58394b9b90b0",
+      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T03:58:16+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "d8a284fae9052ee8",
+      "title": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents",
+      "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T01:54:18+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "3eb00b272d940b1d",
       "title": "21Shares to shutter 9 US crypto ETFs in January",
@@ -30,15 +121,6 @@
       "published_at": "2026-12-29T23:02:40+00:00",
       "symbols": [],
       "topic": "Flows / liquidity"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T22:19:46+00:00",
-      "symbols": [],
-      "topic": "Market context"
     },
     {
       "id": "d974e06282f8d1c1",
@@ -240,69 +322,6 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-29T09:42:18+00:00",
       "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "72a58f799aaa2381",
-      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-      "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T08:29:09+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "3350994548ea81b9",
-      "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
-      "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
-      "source": "CoinDesk",
-      "published_at": "2026-12-29T07:05:23+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "8bc4f97d7e0f926f",
-      "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
-      "url": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
-      "source": "CoinDesk",
-      "published_at": "2026-12-29T06:55:28+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "83c40ffd025ded3b",
-      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
-      "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
-      "source": "CoinDesk",
-      "published_at": "2026-12-29T05:10:02+00:00",
-      "symbols": [
-        "BTC",
-        "ETH",
-        "SOL",
-        "ZEC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "34a6dbf60e602a44",
-      "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
-      "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T04:57:30+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "8ddb91c9151364a0",
-      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
-      "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
-      "source": "CoinDesk",
-      "published_at": "2026-12-29T04:52:00+00:00",
-      "symbols": [
-        "BTC"
-      ],
       "topic": "Market context"
     }
   ],
