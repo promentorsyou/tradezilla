@@ -1,27 +1,116 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-31T10:20:03.144995+00:00",
+  "fetched_at": "2026-12-31T17:58:45.886085+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-31T10:20:03.144995+00:00",
-      "recent_count": 9
+      "checked_at": "2026-12-31T17:58:45.886085+00:00",
+      "recent_count": 7
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-31T10:20:03.144995+00:00",
-      "recent_count": 19
+      "checked_at": "2026-12-31T17:58:45.886085+00:00",
+      "recent_count": 16
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-31T10:20:03.144995+00:00",
+      "checked_at": "2026-12-31T17:58:45.886085+00:00",
       "recent_count": 1
     }
   ],
   "articles": [
+    {
+      "id": "8f32010c6cc6707f",
+      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-31T17:32:01+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "5c6cb7786b8653fb",
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-31T16:59:29+00:00",
+      "symbols": [
+        "ETH"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "16ea6d26c29bb34b",
+      "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+      "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+      "source": "CoinDesk",
+      "published_at": "2026-12-31T16:02:46+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Policy / macro"
+    },
+    {
+      "id": "8638064559b6cf88",
+      "title": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing",
+      "source": "CoinDesk",
+      "published_at": "2026-12-31T16:02:11+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "7fd77e93ff8d1d0a",
+      "title": "Crypto's center of gravity moves to New York",
+      "url": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
+      "source": "CoinDesk",
+      "published_at": "2026-12-31T15:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-31T14:10:18+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "1b10ad6675489058",
+      "title": "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents",
+      "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-31T12:40:29+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "e91cd060308861cc",
+      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+      "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-31T12:30:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "440d0093ad843030",
+      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-31T10:25:50+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "052ca0e6e45b0d49",
       "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
@@ -39,15 +128,6 @@
       "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
       "source": "CoinDesk",
       "published_at": "2026-12-31T07:29:15+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-31T06:00:00+00:00",
       "symbols": [],
       "topic": "Market context"
     },
@@ -180,137 +260,6 @@
       "published_at": "2026-12-30T18:25:50+00:00",
       "symbols": [],
       "topic": "Security / operations"
-    },
-    {
-      "id": "4898dfbeb57d043a",
-      "title": "New York says new stablecoin regime meets GENIUS Act standards",
-      "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
-      "source": "CoinDesk",
-      "published_at": "2026-12-30T16:47:55+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "9af5ad8433856761",
-      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-      "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-30T16:21:32+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "52c1a5e299e933fc",
-      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-30T15:59:01+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "80f8922822e11db6",
-      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-      "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
-      "source": "CoinDesk",
-      "published_at": "2026-12-30T15:11:40+00:00",
-      "symbols": [
-        "SOL"
-      ],
-      "topic": "Security / operations"
-    },
-    {
-      "id": "ba10dc33670e67e0",
-      "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
-      "source": "CoinDesk",
-      "published_at": "2026-12-30T15:00:53+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "3d0f9fce70c88e61",
-      "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-      "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-30T13:48:57+00:00",
-      "symbols": [
-        "ZEC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "2694ba83d6366e20",
-      "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
-      "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-30T13:07:52+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "6d76a6f4fa6a738d",
-      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-      "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-30T13:03:00+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "76e2f0e68ad3ec85",
-      "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
-      "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
-      "source": "CoinDesk",
-      "published_at": "2026-12-30T13:01:01+00:00",
-      "symbols": [],
-      "topic": "Security / operations"
-    },
-    {
-      "id": "c51a07bc66bd664c",
-      "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
-      "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
-      "source": "CoinDesk",
-      "published_at": "2026-12-30T11:55:26+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "6da0dcb72d12c5d0",
-      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-      "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-30T11:44:23+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "c76ccf8b762ba002",
-      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-      "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-30T11:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "524dda27aa49f8b4",
-      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-      "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-30T10:25:56+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
     }
   ],
   "events": [
