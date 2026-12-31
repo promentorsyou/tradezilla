@@ -1,27 +1,79 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-31T02:55:24.252173+00:00",
+  "fetched_at": "2026-12-31T10:20:03.144995+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-31T02:55:24.252173+00:00",
-      "recent_count": 14
+      "checked_at": "2026-12-31T10:20:03.144995+00:00",
+      "recent_count": 9
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-31T02:55:24.252173+00:00",
-      "recent_count": 21
+      "checked_at": "2026-12-31T10:20:03.144995+00:00",
+      "recent_count": 19
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-31T02:55:24.252173+00:00",
+      "checked_at": "2026-12-31T10:20:03.144995+00:00",
       "recent_count": 1
     }
   ],
   "articles": [
+    {
+      "id": "052ca0e6e45b0d49",
+      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-31T08:38:29+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Flows / liquidity"
+    },
+    {
+      "id": "58e04d62c4a650d2",
+      "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+      "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+      "source": "CoinDesk",
+      "published_at": "2026-12-31T07:29:15+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-31T06:00:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "7c8af7ab5a8df7e1",
+      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-31T05:09:07+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "f1e53edfb6347b38",
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+      "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+      "source": "CoinDesk",
+      "published_at": "2026-12-31T04:39:51+00:00",
+      "symbols": [
+        "BTC",
+        "ZEC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "ac4ad38835e73569",
       "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
@@ -35,19 +87,10 @@
     },
     {
       "id": "cf9309e27d18f5db",
-      "title": "US agencies name cryptographic algorithms at risk from AI advances",
+      "title": "NSA names cryptographic algorithms at risk from AI advances",
       "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "published_at": "2026-12-30T23:26:58+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-30T22:19:54+00:00",
       "symbols": [],
       "topic": "Market context"
     },
@@ -268,117 +311,6 @@
         "BTC"
       ],
       "topic": "Market context"
-    },
-    {
-      "id": "72a44b2dfc41503c",
-      "title": "South Korea blocks Naver\u2019s $11.3 billion takeover of crypto exchange Upbit\u2019s parent",
-      "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
-      "source": "CoinDesk",
-      "published_at": "2026-12-30T10:15:47+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "69d79046e348313d",
-      "title": "Venice\u2019s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
-      "url": "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks",
-      "source": "CoinDesk",
-      "published_at": "2026-12-30T10:14:59+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "dd3c07dcb42362a8",
-      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
-      "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-30T10:01:06+00:00",
-      "symbols": [],
-      "topic": "Security / operations"
-    },
-    {
-      "id": "d7c8f501900acb0f",
-      "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
-      "url": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
-      "source": "CoinDesk",
-      "published_at": "2026-12-30T09:18:02+00:00",
-      "symbols": [
-        "XRP"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "7ebb61dce469db38",
-      "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
-      "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-30T08:09:35+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "007b52e6ea52f5b0",
-      "title": "South Korea blocks Naver Financial\u2019s bid for Upbit operator Dunamu",
-      "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-30T07:44:17+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "770377c51bb35372",
-      "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
-      "url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
-      "source": "CoinDesk",
-      "published_at": "2026-12-30T06:01:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "372f210085868a8e",
-      "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
-      "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
-      "source": "CoinDesk",
-      "published_at": "2026-12-30T05:47:16+00:00",
-      "symbols": [
-        "BTC",
-        "XRP"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "7cfaed4d92fc7e03",
-      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-      "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-      "source": "CoinDesk",
-      "published_at": "2026-12-30T05:04:37+00:00",
-      "symbols": [
-        "ETH",
-        "SOL",
-        "DOGE"
-      ],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "9d6a147e21589e7b",
-      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-      "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
-      "source": "CoinDesk",
-      "published_at": "2026-12-30T04:50:01+00:00",
-      "symbols": [
-        "BTC",
-        "ZEC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "f93d58394b9b90b0",
-      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-      "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-30T03:58:16+00:00",
-      "symbols": [],
-      "topic": "Security / operations"
     }
   ],
   "events": [
