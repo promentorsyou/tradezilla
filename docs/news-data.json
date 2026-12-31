@@ -1,27 +1,47 @@
 {
   "schema_version": 1,
-  "fetched_at": "2026-12-30T22:24:41.450103+00:00",
+  "fetched_at": "2026-12-31T02:55:24.252173+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2026-12-30T22:24:41.450103+00:00",
+      "checked_at": "2026-12-31T02:55:24.252173+00:00",
       "recent_count": 14
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2026-12-30T22:24:41.450103+00:00",
+      "checked_at": "2026-12-31T02:55:24.252173+00:00",
       "recent_count": 21
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2026-12-30T22:24:41.450103+00:00",
+      "checked_at": "2026-12-31T02:55:24.252173+00:00",
       "recent_count": 1
     }
   ],
   "articles": [
+    {
+      "id": "ac4ad38835e73569",
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-31T02:14:05+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "cf9309e27d18f5db",
+      "title": "US agencies name cryptographic algorithms at risk from AI advances",
+      "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2026-12-30T23:26:58+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "552e43ae5e35357a",
       "title": "Here\u2019s what happened in crypto today",
@@ -359,24 +379,6 @@
       "published_at": "2026-12-30T03:58:16+00:00",
       "symbols": [],
       "topic": "Security / operations"
-    },
-    {
-      "id": "d8a284fae9052ee8",
-      "title": "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents",
-      "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-30T01:54:18+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "3eb00b272d940b1d",
-      "title": "21Shares to shutter 9 US crypto ETFs in January",
-      "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-29T23:02:40+00:00",
-      "symbols": [],
-      "topic": "Flows / liquidity"
     }
   ],
   "events": [
