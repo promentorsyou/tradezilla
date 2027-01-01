@@ -1,27 +1,96 @@
 {
   "schema_version": 1,
-  "fetched_at": "2027-01-01T12:16:03.231200+00:00",
+  "fetched_at": "2027-01-01T20:04:04.801145+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2027-01-01T12:16:03.231200+00:00",
-      "recent_count": 3
+      "checked_at": "2027-01-01T20:04:04.801145+00:00",
+      "recent_count": 2
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2027-01-01T12:16:03.231200+00:00",
-      "recent_count": 7
+      "checked_at": "2027-01-01T20:04:04.801145+00:00",
+      "recent_count": 6
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2027-01-01T12:16:03.231200+00:00",
+      "checked_at": "2027-01-01T20:04:04.801145+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "bf30c42f2c62b249",
+      "title": "Where crypto\u2019s biggest predictions went wrong in 2026",
+      "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2027-01-01T17:13:39+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "99f3cefba7340131",
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2027-01-01T16:14:13+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
+    {
+      "id": "15104979b6f5b3c0",
+      "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+      "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+      "source": "CoinDesk",
+      "published_at": "2027-01-01T16:13:16+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "4d552e94e4eab547",
+      "title": "10 outrageous forecasts for 2027",
+      "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+      "source": "CoinDesk",
+      "published_at": "2027-01-01T15:46:53+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "9d38dc70ef1f0ebf",
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2027-01-01T13:33:03+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Flows / liquidity"
+    },
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2027-01-01T13:31:03+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "8dcfa80b16357bab",
+      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2027-01-01T12:20:41+00:00",
+      "symbols": [
+        "BTC"
+      ],
+      "topic": "Market context"
+    },
     {
       "id": "0ab08dde68a2b397",
       "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
@@ -30,93 +99,6 @@
       "published_at": "2027-01-01T11:43:13+00:00",
       "symbols": [],
       "topic": "Security / operations"
-    },
-    {
-      "id": "4639b5ead6e2e7cd",
-      "title": "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027",
-      "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-31T18:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "8f32010c6cc6707f",
-      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-31T17:32:01+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "5c6cb7786b8653fb",
-      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-      "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-31T16:59:29+00:00",
-      "symbols": [
-        "ETH"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "16ea6d26c29bb34b",
-      "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-      "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
-      "source": "CoinDesk",
-      "published_at": "2026-12-31T16:02:46+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Policy / macro"
-    },
-    {
-      "id": "8638064559b6cf88",
-      "title": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing",
-      "source": "CoinDesk",
-      "published_at": "2026-12-31T16:02:11+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "7fd77e93ff8d1d0a",
-      "title": "Crypto's center of gravity moves to New York",
-      "url": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
-      "source": "CoinDesk",
-      "published_at": "2026-12-31T15:00:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-31T14:10:18+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "1b10ad6675489058",
-      "title": "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents",
-      "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-31T12:40:29+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "e91cd060308861cc",
-      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-      "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-31T12:30:00+00:00",
-      "symbols": [],
-      "topic": "Market context"
     }
   ],
   "events": [
