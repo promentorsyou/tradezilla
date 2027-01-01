@@ -1,27 +1,36 @@
 {
   "schema_version": 1,
-  "fetched_at": "2027-01-01T03:55:23.256538+00:00",
+  "fetched_at": "2027-01-01T12:16:03.231200+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2027-01-01T03:55:23.256538+00:00",
-      "recent_count": 5
+      "checked_at": "2027-01-01T12:16:03.231200+00:00",
+      "recent_count": 3
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2027-01-01T03:55:23.256538+00:00",
-      "recent_count": 9
+      "checked_at": "2027-01-01T12:16:03.231200+00:00",
+      "recent_count": 7
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2027-01-01T03:55:23.256538+00:00",
+      "checked_at": "2027-01-01T12:16:03.231200+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "0ab08dde68a2b397",
+      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2027-01-01T11:43:13+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
     {
       "id": "4639b5ead6e2e7cd",
       "title": "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027",
@@ -107,60 +116,6 @@
       "source": "Cointelegraph",
       "published_at": "2026-12-31T12:30:00+00:00",
       "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "440d0093ad843030",
-      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-      "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-31T10:25:50+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "052ca0e6e45b0d49",
-      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-      "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-31T08:38:29+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "58e04d62c4a650d2",
-      "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
-      "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
-      "source": "CoinDesk",
-      "published_at": "2026-12-31T07:29:15+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "7c8af7ab5a8df7e1",
-      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-      "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2026-12-31T05:09:07+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "f1e53edfb6347b38",
-      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
-      "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
-      "source": "CoinDesk",
-      "published_at": "2026-12-31T04:39:51+00:00",
-      "symbols": [
-        "BTC",
-        "ZEC"
-      ],
       "topic": "Market context"
     }
   ],
