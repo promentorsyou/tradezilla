@@ -1,27 +1,72 @@
 {
   "schema_version": 1,
-  "fetched_at": "2027-01-02T07:45:58.647005+00:00",
+  "fetched_at": "2027-01-02T14:52:12.408170+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2027-01-02T07:45:58.647005+00:00",
-      "recent_count": 3
+      "checked_at": "2027-01-02T14:52:12.408170+00:00",
+      "recent_count": 4
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2027-01-02T07:45:58.647005+00:00",
+      "checked_at": "2027-01-02T14:52:12.408170+00:00",
       "recent_count": 6
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2027-01-02T07:45:58.647005+00:00",
+      "checked_at": "2027-01-02T14:52:12.408170+00:00",
       "recent_count": 0
     }
   ],
   "articles": [
+    {
+      "id": "552e43ae5e35357a",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2027-01-02T13:53:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "e579c0039698fb98",
+      "title": "Oil surges 10% in weekend trading as U.S., Israel attack Iran",
+      "url": "https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran",
+      "source": "CoinDesk",
+      "published_at": "2027-01-02T13:47:43+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "473c239c47ca6808",
+      "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+      "url": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2027-01-02T13:38:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
+    {
+      "id": "cec98c0cd4a68526",
+      "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2027-01-02T08:51:00+00:00",
+      "symbols": [],
+      "topic": "Security / operations"
+    },
+    {
+      "id": "6cb5efe4f96317f7",
+      "title": "China proposes AI law requiring companies to keep systems under control",
+      "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "published_at": "2027-01-02T07:31:00+00:00",
+      "symbols": [],
+      "topic": "Market context"
+    },
     {
       "id": "56c2a82302e6c72e",
       "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
@@ -70,46 +115,6 @@
       "published_at": "2027-01-01T15:46:53+00:00",
       "symbols": [],
       "topic": "Market context"
-    },
-    {
-      "id": "9d38dc70ef1f0ebf",
-      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
-      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2027-01-01T13:33:03+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Flows / liquidity"
-    },
-    {
-      "id": "552e43ae5e35357a",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2027-01-01T13:31:03+00:00",
-      "symbols": [],
-      "topic": "Market context"
-    },
-    {
-      "id": "8dcfa80b16357bab",
-      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
-      "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2027-01-01T12:20:41+00:00",
-      "symbols": [
-        "BTC"
-      ],
-      "topic": "Market context"
-    },
-    {
-      "id": "0ab08dde68a2b397",
-      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
-      "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "published_at": "2027-01-01T11:43:13+00:00",
-      "symbols": [],
-      "topic": "Security / operations"
     }
   ],
   "events": [
