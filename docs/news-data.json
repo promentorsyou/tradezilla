@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "fetched_at": "2027-01-01T20:04:04.801145+00:00",
+  "fetched_at": "2027-01-02T01:10:54.995905+00:00",
   "sources": [
     {
       "source": "CoinDesk",
       "ok": true,
-      "checked_at": "2027-01-01T20:04:04.801145+00:00",
+      "checked_at": "2027-01-02T01:10:54.995905+00:00",
       "recent_count": 2
     },
     {
       "source": "Cointelegraph",
       "ok": true,
-      "checked_at": "2027-01-01T20:04:04.801145+00:00",
+      "checked_at": "2027-01-02T01:10:54.995905+00:00",
       "recent_count": 6
     },
     {
       "source": "Federal Reserve",
       "ok": true,
-      "checked_at": "2027-01-01T20:04:04.801145+00:00",
+      "checked_at": "2027-01-02T01:10:54.995905+00:00",
       "recent_count": 0
     }
   ],
